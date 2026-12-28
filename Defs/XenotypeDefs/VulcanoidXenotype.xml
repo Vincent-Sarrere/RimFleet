@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <XenotypeDef>
+    <defName>RF_Vulcanoid</defName>
+    <label>vulcanoïde</label>
+
+    <description>Les Vulcanoïdes sont des humanoïdes disciplinés, logiques et naturellement sensibles aux pouvoirs psy. Ils excellent dans la recherche, l'apprentissage et le combat méthodique. Leur constitution élancée, leur légère sensibilité aux rayonnements ultraviolets et leur faible aptitude au minage limitent cependant leur polyvalence. Leur maîtrise émotionnelle s'accompagne également d'une faible sociabilité et d'un intérêt limité pour les arts et la cuisine.</description>
+
+    <descriptionShort>Humanoïdes logiques, disciplinés et sensibles aux pouvoirs psy.</descriptionShort>
+
+    <iconPath>UI/Icons/Xenotypes/Genie</iconPath>
+
+    <combatPowerFactor>1.2</combatPowerFactor>
+    <factionlessGenerationWeight>1</factionlessGenerationWeight>
+    <inheritable>true</inheritable>
+
+    <genes>
+
+      <!-- Apparence -->
+      <li>Skin_SheerWhite</li>
+      <li>Ears_Pointed</li>
+      <li>Hair_ShortOnly</li>
+      <li>Beard_NoBeardOnly</li>
+
+      <!-- Intellect -->
+      <li>AptitudeRemarkable_Intellectual</li>
+      <li>Learning_Fast</li>
+
+      <!-- Pouvoirs psy -->
+      <li>PsychicAbility_Enhanced</li>
+
+      <!-- Discipline -->
+      <li>Aggression_DeadCalm</li>
+      <li>Pain_Reduced</li>
+
+      <!-- Combat -->
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudeRemarkable_Melee</li>
+
+      <!-- Faiblesses sociales et professionnelles -->
+      <li>AptitudeTerrible_Social</li>
+      <li>AptitudeTerrible_Artistic</li>
+      <li>AptitudePoor_Cooking</li>
+      <li>AptitudePoor_Mining</li>
+
+      <!-- Faiblesses physiologiques -->
+      <li>Delicate</li>
+      <li>UVSensitivity_Mild</li>
+
+    </genes>
+
+  </XenotypeDef>
+
+</Defs>

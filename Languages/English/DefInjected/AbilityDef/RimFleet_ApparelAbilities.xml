@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Ability_EmotionalDiscipline.label>emotional discipline</RimFleet_Ability_EmotionalDiscipline.label>
+  <RimFleet_Ability_EmotionalDiscipline.description>The Vulcanoid strengthens their emotional control. Their mental break threshold is reduced by 5 percentage points for one day. Can be used again after one day.</RimFleet_Ability_EmotionalDiscipline.description>
+  <RimFleet_Ability_LogicalConcentration.label>logical concentration</RimFleet_Ability_LogicalConcentration.label>
+  <RimFleet_Ability_LogicalConcentration.description>The Vulcanoid orders their thoughts. For one day, research speed increases by 20 percentage points and global learning factor by 10 percentage points. Can be used again after one day.</RimFleet_Ability_LogicalConcentration.description>
+  <RimFleet_Ability_MasterPresence.label>Master's presence</RimFleet_Ability_MasterPresence.label>
+  <RimFleet_Ability_MasterPresence.description>The Master calms free colonists of their faction on the same map. Their mental break threshold is reduced by 10 percentage points for one day. Can be used again after five days.</RimFleet_Ability_MasterPresence.description>
+  <RimFleet_Ability_DiplomaticPresence.label>diplomatic presence</RimFleet_Ability_DiplomaticPresence.label>
+  <RimFleet_Ability_DiplomaticPresence.description>The diplomat guides free colonists of their faction on the same map. Their social impact and negotiation ability increase by 10 percentage points for one day. Can be used again after five days.</RimFleet_Ability_DiplomaticPresence.description>
+  <RimFleet_Ability_VoiceOfSurak.label>voice of Surak</RimFleet_Ability_VoiceOfSurak.label>
+  <RimFleet_Ability_VoiceOfSurak.description>The Ambassador shares Surak's teachings with free colonists of their faction on the same map. Their mental break threshold is reduced by 10 percentage points for one day. Can be used again after three days.</RimFleet_Ability_VoiceOfSurak.description>
+</LanguageData>

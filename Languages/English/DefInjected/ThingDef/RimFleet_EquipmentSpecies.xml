@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Phaser.label>phaser</RimFleet_Phaser.label>
+  <RimFleet_Phaser.description>An energy weapon for incapacitating targets. It stuns humanlikes, small animals and small mechanoids, but cannot incapacitate creatures or machines that are too large.</RimFleet_Phaser.description>
+  <RimFleet_PlasmaRifle.label>Mk I plasma rifle</RimFleet_PlasmaRifle.label>
+  <RimFleet_PlasmaRifle.description>A RimFleet energy rifle that fires high-energy plasma. Its powerful shots can penetrate conventional shields and ignite flammable targets.</RimFleet_PlasmaRifle.description>
+  <RimFleet_Projectile_Phaser.label>phaser beam</RimFleet_Projectile_Phaser.label>
+  <RimFleet_Projectile_Plasma.label>plasma bolt</RimFleet_Projectile_Plasma.label>
+  <RimFleet_Phaser.verbs.0.label>phaser shot</RimFleet_Phaser.verbs.0.label>
+  <RimFleet_PlasmaRifle.verbs.0.label>plasma shot</RimFleet_PlasmaRifle.verbs.0.label>
+  <RimFleet_PlasmaRifle.tools.0.label>stock</RimFleet_PlasmaRifle.tools.0.label>
+  <RimFleet_Altar_Surak.label>altar of Surak</RimFleet_Altar_Surak.label>
+  <RimFleet_Altar_Surak.description>A sober altar dedicated to Surak's teachings. Vulcanoids perform rites of logic, self-control and promotion here.</RimFleet_Altar_Surak.description>
+  <RimFleet_RitualSpot_Surak.label>Surak ritual spot</RimFleet_RitualSpot_Surak.label>
+  <RimFleet_RitualSpot_Surak.description>A sober location for Vulcanoid rites. Surak's followers meditate here on logic, self-control and each person's place in society.</RimFleet_RitualSpot_Surak.description>
+</LanguageData>

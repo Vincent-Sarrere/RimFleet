@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ===================================================== -->
+  <!-- BASE DES JOBS DE PROMOTION RIMFLEET                   -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      Name="RimFleet_PromotionRiteJobBase"
+      Abstract="True">
+
+    <driverClass>RimFleet.JobDriver_PerformPromotionRite</driverClass>
+
+    <reportString>accomplit un rite de promotion.</reportString>
+
+    <playerInterruptible>true</playerInterruptible>
+
+    <casualInterruptible>false</casualInterruptible>
+
+  </RimFleet.PromotionRiteJobDef>
+
+
+  <!-- ===================================================== -->
+  <!-- CADET -> ÉLÈVE                                        -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      ParentName="RimFleet_PromotionRiteJobBase">
+
+    <defName>RimFleet_PromotionRite_Student</defName>
+
+    <targetCaste>RimFleet_Caste_Student</targetCaste>
+
+  </RimFleet.PromotionRiteJobDef>
+
+
+  <!-- ===================================================== -->
+  <!-- ÉLÈVE -> LOGICIEN                                     -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      ParentName="RimFleet_PromotionRiteJobBase">
+
+    <defName>RimFleet_PromotionRite_Logician</defName>
+
+    <targetCaste>RimFleet_Caste_Logician</targetCaste>
+
+  </RimFleet.PromotionRiteJobDef>
+
+
+  <!-- ===================================================== -->
+  <!-- LOGICIEN -> MAÎTRE                                    -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      ParentName="RimFleet_PromotionRiteJobBase">
+
+    <defName>RimFleet_PromotionRite_Master</defName>
+
+    <targetCaste>RimFleet_Caste_Master</targetCaste>
+
+  </RimFleet.PromotionRiteJobDef>
+
+
+  <!-- ===================================================== -->
+  <!-- LOGICIEN -> DIPLOMATE                                 -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      ParentName="RimFleet_PromotionRiteJobBase">
+
+    <defName>RimFleet_PromotionRite_Diplomat</defName>
+
+    <targetCaste>RimFleet_Caste_Diplomat</targetCaste>
+
+  </RimFleet.PromotionRiteJobDef>
+
+
+  <!-- ===================================================== -->
+  <!-- DIPLOMATE -> AMBASSADEUR                              -->
+  <!-- ===================================================== -->
+
+  <RimFleet.PromotionRiteJobDef
+      ParentName="RimFleet_PromotionRiteJobBase">
+
+    <defName>RimFleet_PromotionRite_Ambassador</defName>
+
+    <targetCaste>RimFleet_Caste_Ambassador</targetCaste>
+
+  </RimFleet.PromotionRiteJobDef>
+
+</Defs>

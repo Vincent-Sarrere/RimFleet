@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Apparel_CadetShirt.label>chemise de cadet</RimFleet_Apparel_CadetShirt.label>
+  <RimFleet_Apparel_CadetShirt.description>Une chemise de cérémonie sobre, grise, portée par les cadets vulcanoïdes. « La logique s'apprend. »</RimFleet_Apparel_CadetShirt.description>
+  <RimFleet_Apparel_EleveShirt.label>chemise d'élève</RimFleet_Apparel_EleveShirt.label>
+  <RimFleet_Apparel_EleveShirt.description>Une chemise de cérémonie gris clair, portée par les élèves vulcanoïdes. « Chaque vérité mérite d'être comprise. »</RimFleet_Apparel_EleveShirt.description>
+  <RimFleet_Apparel_LogicianShirt.label>chemise de logicien</RimFleet_Apparel_LogicianShirt.label>
+  <RimFleet_Apparel_LogicianShirt.description>Une chemise de cérémonie verte, portée par les logiciens vulcanoïdes. « Les faits précèdent les émotions. »</RimFleet_Apparel_LogicianShirt.description>
+  <RimFleet_Apparel_MasterRobe.label>robe de Maître</RimFleet_Apparel_MasterRobe.label>
+  <RimFleet_Apparel_MasterRobe.description>Une robe de cérémonie ivoire, portée par les Maîtres vulcanoïdes. « La maîtrise de soi conduit à la sagesse. »</RimFleet_Apparel_MasterRobe.description>
+  <RimFleet_Apparel_DiplomatRobe.label>robe de diplomate</RimFleet_Apparel_DiplomatRobe.label>
+  <RimFleet_Apparel_DiplomatRobe.description>Une robe de cérémonie bleu nuit, portée par les diplomates vulcanoïdes. « La compréhension vaut mieux que le conflit. »</RimFleet_Apparel_DiplomatRobe.description>
+  <RimFleet_Apparel_AmbassadorRobe.label>robe d'ambassadeur</RimFleet_Apparel_AmbassadorRobe.label>
+  <RimFleet_Apparel_AmbassadorRobe.description>Une robe de cérémonie bordeaux, portée par les ambassadeurs vulcanoïdes. « La paix est le fruit de la logique. »</RimFleet_Apparel_AmbassadorRobe.description>
+  <RimFleet_Apparel_StarfleetCommand.label>uniforme Starfleet de commandement</RimFleet_Apparel_StarfleetCommand.label>
+  <RimFleet_Apparel_StarfleetCommand.description>Un uniforme jaune inspiré de Starfleet, destiné au personnel de commandement.</RimFleet_Apparel_StarfleetCommand.description>
+  <RimFleet_Apparel_StarfleetScience.label>uniforme Starfleet scientifique</RimFleet_Apparel_StarfleetScience.label>
+  <RimFleet_Apparel_StarfleetScience.description>Un uniforme bleu inspiré de Starfleet, destiné au personnel scientifique et médical.</RimFleet_Apparel_StarfleetScience.description>
+  <RimFleet_Apparel_StarfleetSecurity.label>uniforme Starfleet de sécurité</RimFleet_Apparel_StarfleetSecurity.label>
+  <RimFleet_Apparel_StarfleetSecurity.description>Un uniforme rouge inspiré de Starfleet, destiné au personnel de sécurité et de combat.</RimFleet_Apparel_StarfleetSecurity.description>
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RF_Teleporter_MkI</defName>
+    <label>téléporteur RimFleet Mk I</label>
+    <description>Plateforme de téléportation RimFleet Mk I pilotée par une console. Une expédition à la fois. Après son retour, sa consommation diminue de 20 000 W à 2 500 W en 72 heures alimentées. Installation sur sous-structure de gravship.</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Teleporter_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(3,3)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <researchPrerequisites>
+      <li>ShipBasics</li>
+    </researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <placeWorkers>
+      <li>RimFleet.PlaceWorker_RFUniqueTeleporter</li>
+      <li>PlaceWorker_OnSubstructure</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>2500</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li>
+        <compClass>RimFleet.CompTeleporter</compClass>
+      </li>
+      <li Class="RimFleet.CompProperties_RFTeleporterTravel">
+        <maxWorldRange>100</maxWorldRange>
+        <arrivalRadius>8</arrivalRadius>
+        <powerRecovered>2500</powerRecovered>
+        <powerAfter24Hours>5000</powerAfter24Hours>
+        <powerAfter12Hours>10000</powerAfter12Hours>
+        <powerAfterReturn>20000</powerAfterReturn>
+      </li>
+    </comps>
+    <building>
+      <isEdifice>true</isEdifice>
+    </building>
+  </ThingDef>
+</Defs>

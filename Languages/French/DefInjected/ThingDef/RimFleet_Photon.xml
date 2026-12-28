@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_PhotonLauncher_MkI.label>lance-torpilles photonique Mk I</RF_PhotonLauncher_MkI.label>
+  <RF_PhotonLauncher_MkI.description>Tourelle photonique embarquée destinée à la défense des gravships. Ses deux tubes permettent de lancer des salves de torpilles photoniques à moyenne et longue portée.
+
+Son magasin contient quatre torpilles. Après ravitaillement par un colon, le système recharge automatiquement une torpille par heure, même hors tension. Un tir individuel reste possible lorsqu’une seule torpille est disponible.
+
+Portée : 12 à 70 cases. Alimentation électrique nécessaire au tir : 1 000 W.</RF_PhotonLauncher_MkI.description>
+  <RF_PhotonLauncherGun_MkI.label>canon photonique Mk I</RF_PhotonLauncherGun_MkI.label>
+  <RF_PhotonLauncherGun_MkI.description>Arme interne du lance-torpilles photonique Mk I de RimFleet.</RF_PhotonLauncherGun_MkI.description>
+  <RF_PhotonLauncherGun_MkI.verbs.0.label>salve photonique</RF_PhotonLauncherGun_MkI.verbs.0.label>
+  <RF_PhotonTorpedoAmmo_MkI.label>torpille photonique Mk I (munition)</RF_PhotonTorpedoAmmo_MkI.label>
+  <RF_PhotonTorpedoAmmo_MkI.description>Munition physique du lance-torpilles photonique Mk I. Apportée par les colons avant le chargement interne.</RF_PhotonTorpedoAmmo_MkI.description>
+  <RimFleet_Projectile_PhotonTorpedoMkI.label>torpille photonique Mk I</RimFleet_Projectile_PhotonTorpedoMkI.label>
+</LanguageData>

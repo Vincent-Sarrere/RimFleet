@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ====================================================== -->
+  <!-- CADET                                                  -->
+  <!-- Caste initiale                                         -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Cadet</defName>
+    <label>cadet</label>
+
+    <description>Premier niveau de la formation vulcanoïde. Le cadet apprend les principes fondamentaux de logique, de discipline et de maîtrise de soi.</description>
+
+    <apparelDescription>Uniforme gris de cadet.</apparelDescription>
+
+    <displayOrder>10</displayOrder>
+    <isStartingCaste>true</isStartingCaste>
+
+    <promotesTo>
+      <li>RimFleet_Caste_Student</li>
+    </promotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_CadetShirt</li>
+    </casteApparel>
+
+    <grantedAbilities>
+      <li>RimFleet_Ability_EmotionalDiscipline</li>
+    </grantedAbilities>
+  </RimFleet.CasteDef>
+
+
+  <!-- ====================================================== -->
+  <!-- ELEVE                                                  -->
+  <!-- Promotion : Cadet -> Élève                             -->
+  <!--                                                       -->
+  <!-- 20 jours                                               -->
+  <!-- 10 échantillons                                        -->
+  <!-- Méditation >= 80 %                                     -->
+  <!-- Humeur >= 30 %                                         -->
+  <!-- Tir >= 5                                               -->
+  <!-- Mêlée >= 4                                             -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Student</defName>
+    <label>élève</label>
+
+    <description>Vulcanoïde engagé dans l'étude structurée des enseignements de Surak.</description>
+
+    <apparelDescription>Uniforme gris clair porté par les élèves vulcanoïdes.</apparelDescription>
+
+    <displayOrder>20</displayOrder>
+
+    <promotesTo>
+      <li>RimFleet_Caste_Logician</li>
+    </promotesTo>
+
+    <demotesTo>RimFleet_Caste_Cadet</demotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_EleveShirt</li>
+    </casteApparel>
+
+    <casteBonusHediff>RimFleet_Hediff_CasteBonus_Student</casteBonusHediff>
+
+    <grantedAbilities>
+      <li>RimFleet_Ability_LogicalConcentration</li>
+    </grantedAbilities>
+
+    <minimumDaysInCurrentCaste>20</minimumDaysInCurrentCaste>
+    <minimumProgressSamples>10</minimumProgressSamples>
+    <minimumMeditationAverage>0.80</minimumMeditationAverage>
+    <minimumMoodAverage>0.30</minimumMoodAverage>
+    <mentalBreakFreeDays>0</mentalBreakFreeDays>
+
+    <skillRequirements>
+      <li>
+        <skill>Shooting</skill>
+        <minimumLevel>5</minimumLevel>
+      </li>
+      <li>
+        <skill>Melee</skill>
+        <minimumLevel>4</minimumLevel>
+      </li>
+    </skillRequirements>
+
+  </RimFleet.CasteDef>
+
+
+  <!-- ====================================================== -->
+  <!-- LOGICIEN                                               -->
+  <!-- Promotion : Élève -> Logicien                          -->
+  <!--                                                       -->
+  <!-- 30 jours                                               -->
+  <!-- 15 échantillons                                        -->
+  <!-- Méditation >= 80 %                                     -->
+  <!-- Humeur >= 40 %                                         -->
+  <!-- Intellectuel >= 6                                      -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Logician</defName>
+    <label>logicien</label>
+
+    <description>Vulcanoïde ayant acquis une maîtrise reconnue du raisonnement logique et de la discipline personnelle.</description>
+
+    <apparelDescription>Uniforme vert distinguant les maîtres de la logique vulcanoïde.</apparelDescription>
+
+    <displayOrder>30</displayOrder>
+
+    <promotesTo>
+      <li>RimFleet_Caste_Master</li>
+      <li>RimFleet_Caste_Diplomat</li>
+    </promotesTo>
+
+    <demotesTo>RimFleet_Caste_Student</demotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_LogicianShirt</li>
+    </casteApparel>
+
+    <casteBonusHediff>RimFleet_Hediff_CasteBonus_Logician</casteBonusHediff>
+
+    <minimumDaysInCurrentCaste>30</minimumDaysInCurrentCaste>
+    <minimumProgressSamples>15</minimumProgressSamples>
+    <minimumMeditationAverage>0.80</minimumMeditationAverage>
+    <minimumMoodAverage>0.40</minimumMoodAverage>
+    <mentalBreakFreeDays>0</mentalBreakFreeDays>
+
+    <skillRequirements>
+      <li>
+        <skill>Intellectual</skill>
+        <minimumLevel>6</minimumLevel>
+      </li>
+    </skillRequirements>
+
+  </RimFleet.CasteDef>
+
+
+  <!-- ====================================================== -->
+  <!-- MAITRE                                                 -->
+  <!-- Promotion : Logicien -> Maître                         -->
+  <!--                                                       -->
+  <!-- 40 jours                                               -->
+  <!-- 30 échantillons                                        -->
+  <!-- Méditation >= 80 %                                     -->
+  <!-- Humeur >= 50 %                                         -->
+  <!-- 30 jours sans crise mentale                            -->
+  <!-- Intellectuel >= 10                                     -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Master</defName>
+    <label>maître</label>
+
+    <description>Vulcanoïde ayant atteint un degré supérieur de maîtrise intellectuelle, mentale et philosophique.</description>
+
+    <apparelDescription>Robe cérémonielle ivoire portée par les maîtres vulcanoïdes.</apparelDescription>
+
+    <displayOrder>40</displayOrder>
+
+    <demotesTo>RimFleet_Caste_Logician</demotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_MasterRobe</li>
+    </casteApparel>
+
+    <casteBonusHediff>RimFleet_Hediff_CasteBonus_Master</casteBonusHediff>
+
+    <grantedAbilities>
+      <li>RimFleet_Ability_MasterPresence</li>
+    </grantedAbilities>
+
+    <minimumDaysInCurrentCaste>40</minimumDaysInCurrentCaste>
+    <minimumProgressSamples>30</minimumProgressSamples>
+    <minimumMeditationAverage>0.80</minimumMeditationAverage>
+    <minimumMoodAverage>0.50</minimumMoodAverage>
+    <mentalBreakFreeDays>30</mentalBreakFreeDays>
+
+    <skillRequirements>
+      <li>
+        <skill>Intellectual</skill>
+        <minimumLevel>10</minimumLevel>
+      </li>
+    </skillRequirements>
+
+  </RimFleet.CasteDef>
+
+
+  <!-- ====================================================== -->
+  <!-- DIPLOMATE                                              -->
+  <!-- Promotion : Logicien -> Diplomate                      -->
+  <!--                                                       -->
+  <!-- 40 jours                                               -->
+  <!-- 30 échantillons                                        -->
+  <!-- Méditation >= 80 %                                     -->
+  <!-- Humeur >= 40 %                                         -->
+  <!-- 30 jours sans crise mentale                            -->
+  <!-- Social >= 8                                            -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Diplomat</defName>
+    <label>diplomate</label>
+
+    <description>Vulcanoïde spécialisé dans la médiation, la négociation et les relations entre cultures.</description>
+
+    <apparelDescription>Robe cérémonielle bleu nuit portée par les diplomates vulcanoïdes.</apparelDescription>
+
+    <displayOrder>50</displayOrder>
+
+    <promotesTo>
+      <li>RimFleet_Caste_Ambassador</li>
+    </promotesTo>
+
+    <demotesTo>RimFleet_Caste_Logician</demotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_DiplomatRobe</li>
+    </casteApparel>
+
+    <casteBonusHediff>RimFleet_Hediff_CasteBonus_Diplomat</casteBonusHediff>
+
+    <grantedAbilities>
+      <li>RimFleet_Ability_DiplomaticPresence</li>
+    </grantedAbilities>
+
+    <minimumDaysInCurrentCaste>40</minimumDaysInCurrentCaste>
+    <minimumProgressSamples>30</minimumProgressSamples>
+    <minimumMeditationAverage>0.80</minimumMeditationAverage>
+    <minimumMoodAverage>0.40</minimumMoodAverage>
+    <mentalBreakFreeDays>30</mentalBreakFreeDays>
+
+    <skillRequirements>
+      <li>
+        <skill>Social</skill>
+        <minimumLevel>8</minimumLevel>
+      </li>
+    </skillRequirements>
+
+  </RimFleet.CasteDef>
+
+
+  <!-- ====================================================== -->
+  <!-- AMBASSADEUR                                            -->
+  <!-- Promotion : Diplomate -> Ambassadeur                   -->
+  <!--                                                       -->
+  <!-- 60 jours                                               -->
+  <!-- 30 échantillons                                        -->
+  <!-- Méditation >= 80 %                                     -->
+  <!-- Humeur >= 40 %                                         -->
+  <!-- 30 jours sans crise mentale                            -->
+  <!-- Social >= 12                                           -->
+  <!-- Intellectuel >= 8                                      -->
+  <!-- ====================================================== -->
+
+  <RimFleet.CasteDef>
+    <defName>RimFleet_Caste_Ambassador</defName>
+    <label>ambassadeur</label>
+
+    <description>Plus haut rang de la branche diplomatique vulcanoïde. L'ambassadeur représente son peuple auprès des autres civilisations.</description>
+
+    <apparelDescription>Robe cérémonielle bordeaux réservée aux ambassadeurs vulcanoïdes.</apparelDescription>
+
+    <displayOrder>60</displayOrder>
+
+    <demotesTo>RimFleet_Caste_Diplomat</demotesTo>
+
+    <casteApparel>
+      <li>RimFleet_Apparel_AmbassadorRobe</li>
+    </casteApparel>
+
+    <casteBonusHediff>RimFleet_Hediff_CasteBonus_Ambassador</casteBonusHediff>
+
+    <grantedAbilities>
+      <li>RimFleet_Ability_VoiceOfSurak</li>
+    </grantedAbilities>
+
+    <minimumDaysInCurrentCaste>60</minimumDaysInCurrentCaste>
+    <minimumProgressSamples>30</minimumProgressSamples>
+    <minimumMeditationAverage>0.80</minimumMeditationAverage>
+    <minimumMoodAverage>0.40</minimumMoodAverage>
+    <mentalBreakFreeDays>30</mentalBreakFreeDays>
+
+    <skillRequirements>
+      <li>
+        <skill>Social</skill>
+        <minimumLevel>12</minimumLevel>
+      </li>
+      <li>
+        <skill>Intellectual</skill>
+        <minimumLevel>8</minimumLevel>
+      </li>
+    </skillRequirements>
+
+  </RimFleet.CasteDef>
+
+</Defs>

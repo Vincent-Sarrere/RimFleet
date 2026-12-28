@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_Photon_Reload>Recharger le lance-torpilles</RF_Photon_Reload>
+  <RF_Photon_Full>Recharger le lance-torpilles (charge maximale ou en cours)</RF_Photon_Full>
+  <RF_Photon_Unreachable>Recharger le lance-torpilles (inaccessible ou réservé)</RF_Photon_Unreachable>
+  <RF_Photon_NoAmmo>Recharger le lance-torpilles (aucune munition disponible)</RF_Photon_NoAmmo>
+  <RF_Photon_Ready>Torpilles prêtes : {0}/{1}</RF_Photon_Ready>
+  <RF_Photon_Loading>En rechargement : {0} ({1} ticks avant la prochaine)</RF_Photon_Loading>
+</LanguageData>

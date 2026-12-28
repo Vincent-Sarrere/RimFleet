@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_Photon_Reload>Reload photon torpedo launcher</RF_Photon_Reload>
+  <RF_Photon_Full>Reload photon torpedo launcher (full or loading)</RF_Photon_Full>
+  <RF_Photon_Unreachable>Reload photon torpedo launcher (unreachable or reserved)</RF_Photon_Unreachable>
+  <RF_Photon_NoAmmo>Reload photon torpedo launcher (no ammunition available)</RF_Photon_NoAmmo>
+  <RF_Photon_Ready>Torpedoes ready: {0}/{1}</RF_Photon_Ready>
+  <RF_Photon_Loading>Loading: {0} ({1} ticks until next)</RF_Photon_Loading>
+</LanguageData>

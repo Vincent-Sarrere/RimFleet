@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+<RF_Caste_Error_NotEligiblePawn>{0} is not a free colonist eligible for the RimFleet caste system.</RF_Caste_Error_NotEligiblePawn>
+
+<RF_Caste_Requirement_NotPlayerFaction>The pawn must belong to the player's faction.</RF_Caste_Requirement_NotPlayerFaction>
+<RF_Caste_Requirement_Prisoner>A prisoner cannot be promoted within the RimFleet caste system.</RF_Caste_Requirement_Prisoner>
+<RF_Caste_Requirement_Slave>A slave cannot be promoted within the RimFleet caste system.</RF_Caste_Requirement_Slave>
+
+  <!-- ============================= -->
+  <!-- General errors                -->
+  <!-- ============================= -->
+
+  <RF_Caste_Error_NoPawn>No pawn was provided.</RF_Caste_Error_NoPawn>
+
+  <RF_Caste_Error_NotVulcanoid>{0} is not a Vulcanoid.</RF_Caste_Error_NotVulcanoid>
+
+  <RF_Caste_Error_ComponentUnavailable>The RimFleet caste registry is unavailable.</RF_Caste_Error_ComponentUnavailable>
+
+  <RF_Caste_Error_NoStartingCaste>No RimFleet starting caste is defined.</RF_Caste_Error_NoStartingCaste>
+
+  <RF_Caste_Error_NoTargetCaste>No destination caste was provided.</RF_Caste_Error_NoTargetCaste>
+
+  <RF_Caste_Error_PawnUnavailable>{0} is no longer in a condition to be elevated or demoted.</RF_Caste_Error_PawnUnavailable>
+
+
+  <!-- ============================= -->
+  <!-- Initial assignment            -->
+  <!-- ============================= -->
+
+  <RF_Caste_Error_AlreadyAssigned>{0} already has a caste.</RF_Caste_Error_AlreadyAssigned>
+
+
+  <!-- ============================= -->
+  <!-- Letters                       -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromotionLetterLabel>Caste Elevation</RF_Caste_PromotionLetterLabel>
+
+  <RF_Caste_DemotionLetterLabel>Caste Reassessment</RF_Caste_DemotionLetterLabel>
+
+
+  <!-- ============================= -->
+  <!-- Elevation                     -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromotionSuccess>{0} has demonstrated the discipline, emotional control and dedication required to enter the {1} caste.
+
+This elevation is now formally recognized by the Vulcanoid community.</RF_Caste_PromotionSuccess>
+
+
+  <!-- ============================= -->
+  <!-- Demotion                      -->
+  <!-- ============================= -->
+
+  <RF_Caste_DemotionSuccess>{0} no longer meets the requirements of the {1} caste and returns to the {2} caste.
+
+This decision reflects an objective reassessment of their progression.</RF_Caste_DemotionSuccess>
+
+  <RF_Caste_DemotionSuccessWithReason>{0} no longer meets the requirements of the {1} caste and returns to the {2} caste.
+
+Reason:
+{3}
+
+This decision reflects an objective reassessment of their progression.</RF_Caste_DemotionSuccessWithReason>
+
+
+  <!-- ============================= -->
+  <!-- Elevation gizmo               -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromoteGizmoLabel>Perform Elevation</RF_Caste_PromoteGizmoLabel>
+
+  <RF_Caste_PromoteGizmoDescription>Begin the elevation rite toward a higher Vulcanoid caste.</RF_Caste_PromoteGizmoDescription>
+
+  <RF_Caste_PromotionPossible>Eligible for elevation to the {0} caste.</RF_Caste_PromotionPossible>
+
+  <RF_Caste_MultiplePromotionPaths>Several elevation paths are available:</RF_Caste_MultiplePromotionPaths>
+
+  <RF_Caste_BecomeCaste>Enter the {0} caste</RF_Caste_BecomeCaste>
+
+
+  <!-- ============================= -->
+  <!-- Altar and rite of Surak       -->
+  <!-- ============================= -->
+
+  <RF_Caste_AltarRequired>The elevation must be performed near an Altar of Surak.</RF_Caste_AltarRequired>
+
+  <RF_Caste_NoUsableAltar>No accessible and available Altar of Surak was found.</RF_Caste_NoUsableAltar>
+
+  <RF_Caste_RiteInvalidTarget>The caste targeted by this elevation rite is invalid.</RF_Caste_RiteInvalidTarget>
+
+  <RF_Caste_RiteMissingForCaste>No elevation rite is defined for entering the {0} caste.</RF_Caste_RiteMissingForCaste>
+
+  <RF_Caste_RiteCouldNotStart>{0} cannot begin the elevation rite.</RF_Caste_RiteCouldNotStart>
+
+  <RF_Caste_RitePromotionSuccess>The ceremony is complete.
+
+{0} now enters the {1} caste.</RF_Caste_RitePromotionSuccess>
+
+
+  <!-- ============================= -->
+  <!-- Caste inspector               -->
+  <!-- ============================= -->
+
+  <RF_Caste_TabLabel>Caste</RF_Caste_TabLabel>
+
+  <RF_Caste_Title>Vulcanoid caste</RF_Caste_Title>
+
+  <RF_Caste_Current>Current caste</RF_Caste_Current>
+
+  <RF_Caste_NoCaste>No caste assigned.</RF_Caste_NoCaste>
+
+  <RF_Caste_AvailablePromotions>Available elevations</RF_Caste_AvailablePromotions>
+
+  <RF_Caste_NoFurtherPromotion>No further elevation available.</RF_Caste_NoFurtherPromotion>
+
+  <RF_Caste_Apparel>Caste apparel</RF_Caste_Apparel>
+
+  <RF_Caste_LockedPromotion>Elevation to {0} — requirements not met:</RF_Caste_LockedPromotion>
+
+  <!-- ============================= -->
+  <!-- Structural requirements       -->
+  <!-- ============================= -->
+
+  <RF_Caste_Requirement_InvalidPawn>Invalid pawn.</RF_Caste_Requirement_InvalidPawn>
+
+  <RF_Caste_Requirement_PawnUnavailable>The pawn is dead or unavailable.</RF_Caste_Requirement_PawnUnavailable>
+
+  <RF_Caste_Requirement_NotVulcanoid>Only Vulcanoids can enter RimFleet castes.</RF_Caste_Requirement_NotVulcanoid>
+
+  <RF_Caste_Requirement_InvalidTarget>Invalid target caste.</RF_Caste_Requirement_InvalidTarget>
+
+  <RF_Caste_Requirement_NoCurrentCaste>No current caste is registered.</RF_Caste_Requirement_NoCurrentCaste>
+
+  <RF_Caste_Requirement_TargetNotAccessible>The {0} caste is not accessible from the current caste.</RF_Caste_Requirement_TargetNotAccessible>
+
+  <RF_Caste_Requirement_NoProgressRecord>Progress data is not available yet.</RF_Caste_Requirement_NoProgressRecord>
+
+
+  <!-- ============================= -->
+  <!-- Progression requirements      -->
+  <!-- ============================= -->
+
+  <RF_Caste_Requirement_Tenure>Insufficient tenure: {0}/{1} days ({2} days remaining).</RF_Caste_Requirement_Tenure>
+
+  <RF_Caste_Requirement_ProgressSamples>Insufficient progress data: {0}/{1} observed days.</RF_Caste_Requirement_ProgressSamples>
+
+  <RF_Caste_Requirement_Meditation>Average daily meditation below requirement: {0}/{1}.</RF_Caste_Requirement_Meditation>
+
+  <RF_Caste_Requirement_Mood>Average mood below requirement: {0}/{1}.</RF_Caste_Requirement_Mood>
+
+  <RF_Caste_Requirement_MentalBreak>Recent mental break: the last episode occurred {0} days ago; {1} days of stability are required ({2} days remaining).</RF_Caste_Requirement_MentalBreak>
+
+  <RF_Caste_Requirement_Skill>Insufficient {0} skill: level {1}/{2}.</RF_Caste_Requirement_Skill>
+
+<RF_Caste_Offense_Grave>Serious offense: {0}</RF_Caste_Offense_Grave>
+<RF_Caste_Offense_Major>Major offense: {0}</RF_Caste_Offense_Major>
+
+<RF_Caste_OffenseDetail_DirectCannibalism>deliberate direct consumption of human flesh.</RF_Caste_OffenseDetail_DirectCannibalism>
+<RF_Caste_OffenseDetail_ButcheredHuman>butchering a human corpse.</RF_Caste_OffenseDetail_ButcheredHuman>
+<RF_Caste_OffenseDetail_HarvestedOrgan>harvesting a human organ.</RF_Caste_OffenseDetail_HarvestedOrgan>
+<RF_Caste_OffenseDetail_Enslavement>enslaving a prisoner.</RF_Caste_OffenseDetail_Enslavement>
+<RF_Caste_OffenseDetail_ExecutedInnocentPrisoner>executing an innocent prisoner.</RF_Caste_OffenseDetail_ExecutedInnocentPrisoner>
+<RF_Caste_OffenseDetail_ExecutedGuest>executing a guest.</RF_Caste_OffenseDetail_ExecutedGuest>
+<RF_Caste_OffenseDetail_ExecutedColonist>executing a colonist.</RF_Caste_OffenseDetail_ExecutedColonist>
+<RF_Caste_OffenseDetail_FireStarting>deliberately starting a fire during a fire-starting spree.</RF_Caste_OffenseDetail_FireStarting>
+<RF_Caste_OffenseDetail_UnjustifiedKilling>Unjustified killing.</RF_Caste_OffenseDetail_UnjustifiedKilling>
+
+</LanguageData>

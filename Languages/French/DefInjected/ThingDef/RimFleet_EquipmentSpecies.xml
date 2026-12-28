@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Phaser.label>phaser</RimFleet_Phaser.label>
+  <RimFleet_Phaser.description>Arme énergétique de neutralisation. Elle étourdit les humanoïdes, les petits animaux et les petits mécanoïdes, mais reste inefficace contre les créatures et machines trop massives.</RimFleet_Phaser.description>
+  <RimFleet_PlasmaRifle.label>fusil à plasma Mk I</RimFleet_PlasmaRifle.label>
+  <RimFleet_PlasmaRifle.description>Fusil énergétique RimFleet projetant du plasma à haute énergie. Ses tirs extrêmement puissants peuvent traverser les boucliers conventionnels et enflammer les cibles inflammables.</RimFleet_PlasmaRifle.description>
+  <RimFleet_Projectile_Phaser.label>faisceau de phaser</RimFleet_Projectile_Phaser.label>
+  <RimFleet_Projectile_Plasma.label>tir de plasma</RimFleet_Projectile_Plasma.label>
+  <RimFleet_Phaser.verbs.0.label>tir de phaser</RimFleet_Phaser.verbs.0.label>
+  <RimFleet_PlasmaRifle.verbs.0.label>tir de plasma</RimFleet_PlasmaRifle.verbs.0.label>
+  <RimFleet_PlasmaRifle.tools.0.label>crosse</RimFleet_PlasmaRifle.tools.0.label>
+  <RimFleet_Altar_Surak.label>autel de Surak</RimFleet_Altar_Surak.label>
+  <RimFleet_Altar_Surak.description>Un autel sobre consacré aux enseignements de Surak. Les Vulcanoïdes y accomplissent les rites de logique, de maîtrise de soi et de promotion.</RimFleet_Altar_Surak.description>
+  <RimFleet_RitualSpot_Surak.label>point de rite de Surak</RimFleet_RitualSpot_Surak.label>
+  <RimFleet_RitualSpot_Surak.description>Un emplacement sobre destiné aux rites vulcanoïdes. Les disciples de Surak y méditent sur la logique, la maîtrise de soi et la place de chacun dans la société.</RimFleet_RitualSpot_Surak.description>
+</LanguageData>

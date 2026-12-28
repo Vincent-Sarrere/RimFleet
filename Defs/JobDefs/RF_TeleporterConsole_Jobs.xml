@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <JobDef>
+    <defName>RF_OperateTeleporterConsole</defName>
+    <driverClass>RimFleet.JobDriver_RFOperateTeleporterConsole</driverClass>
+    <reportString>utilise la console de téléportation.</reportString>
+  </JobDef>
+</Defs>

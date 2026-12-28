@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_Teleporter_MkI.label>RimFleet Mk I teleporter</RF_Teleporter_MkI.label>
+  <RF_Teleporter_MkI.description>RimFleet Mk I teleporter platform controlled by a console. One expedition at a time. After the expedition returns, power consumption decreases from 20,000 W to 2,500 W over 72 powered hours. Must be installed on gravship substructure.</RF_Teleporter_MkI.description>
+  <RF_TeleporterConsole_MkI.label>RimFleet Mk I teleporter console</RF_TeleporterConsole_MkI.label>
+  <RF_TeleporterConsole_MkI.description>Control console for the RimFleet Mk I teleporter on the same map. A colonist must operate the console to send or recall travellers.</RF_TeleporterConsole_MkI.description>
+</LanguageData>

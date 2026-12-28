@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <WorkGiverDef>
+    <defName>RF_ReloadPhotonLauncher</defName>
+    <label>resupply photon torpedo launcher</label>
+    <giverClass>RimFleet.Weapons.WorkGiver_ReloadPhotonLauncher</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>95</priorityInType>
+    <verb>resupply</verb>
+    <gerund>resupplying</gerund>
+  </WorkGiverDef>
+</Defs>

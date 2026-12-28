@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ============================== -->
+  <!-- DISCIPLINE EMOTIONNELLE        -->
+  <!-- ============================== -->
+
+  <AbilityDef>
+    <defName>RimFleet_Ability_EmotionalDiscipline</defName>
+    <label>discipline émotionnelle</label>
+    <description>Le Vulcanoïde concentre son esprit afin de renforcer temporairement sa maîtrise émotionnelle. Réduit le seuil de rupture mentale pendant une journée.</description>
+
+    <iconPath>UI/Abilities/RimFleet_EmotionalDiscipline</iconPath>
+
+    <!-- Une utilisation par journée de jeu. -->
+    <cooldownTicksRange>60000~60000</cooldownTicksRange>
+
+    <!-- La capacité agit directement sur son utilisateur. -->
+    <targetRequired>false</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimFleet.CompProperties_AbilityApplyHediff">
+        <hediffDef>RimFleet_Hediff_EmotionalDiscipline</hediffDef>
+        <durationTicks>60000</durationTicks>
+        <applyToCaster>true</applyToCaster>
+      </li>
+    </comps>
+  </AbilityDef>
+
+
+  <!-- ============================== -->
+  <!-- CONCENTRATION LOGIQUE          -->
+  <!-- ============================== -->
+
+  <AbilityDef>
+    <defName>RimFleet_Ability_LogicalConcentration</defName>
+    <label>concentration logique</label>
+    <description>Le Vulcanoïde ordonne méthodiquement ses pensées afin d'améliorer temporairement ses capacités d'analyse et d'apprentissage.</description>
+
+    <iconPath>UI/Abilities/RimFleet_LogicalConcentration</iconPath>
+
+    <!-- Une utilisation par journée de jeu. -->
+    <cooldownTicksRange>60000~60000</cooldownTicksRange>
+
+    <!-- La capacité agit directement sur son utilisateur. -->
+    <targetRequired>false</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimFleet.CompProperties_AbilityApplyHediff">
+        <hediffDef>RimFleet_Hediff_LogicalConcentration</hediffDef>
+        <durationTicks>60000</durationTicks>
+        <applyToCaster>true</applyToCaster>
+      </li>
+    </comps>
+  </AbilityDef>
+
+
+    <!-- ============================== -->
+  <!-- VOIX DE SURAK                  -->
+  <!-- Aptitude collective de l'Ambassadeur  -->
+  <!-- ============================== -->
+
+  <AbilityDef>
+    <defName>RimFleet_Ability_VoiceOfSurak</defName>
+    <label>voix de Surak</label>
+
+    <description>L'Ambassadeur transmet les enseignements de Surak à l'ensemble de la colonie. Tous les colons libres présents sur la carte bénéficient pendant une journée d'une réduction de 10 % de leur seuil de rupture mentale.</description>
+
+    <!-- Icône vanilla provisoire. -->
+    <iconPath>UI/Abilities/LeaderSpeech</iconPath>
+
+    <!-- Une utilisation tous les trois jours. -->
+    <cooldownTicksRange>180000~180000</cooldownTicksRange>
+
+    <!-- Aucun ciblage manuel. -->
+    <targetRequired>false</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>1.5</warmupTime>
+
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimFleet.CompProperties_AbilityApplyHediffToMapColonists">
+        <colonistHediff>RimFleet_Hediff_MasterPresence</colonistHediff>
+        <durationTicks>60000</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+
+</Defs>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RF_TeleporterConsole_MkI</defName>
+    <label>console de téléportation RimFleet Mk I</label>
+    <description>Console de commande du téléporteur RimFleet Mk I présent sur la même carte. Un colon doit utiliser son poste opérateur pour envoyer ou rappeler des voyageurs.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/RimFleet/TeleporterConsole/RF_Console_MkI</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+      <shaderType>CutoutComplex</shaderType>
+      <drawOffsetNorth>(0,0,0.2)</drawOffsetNorth>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <rotatable>true</rotatable>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(1,0,-1)</interactionCellOffset>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>ShipBasics</li>
+    </researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>100</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="RimFleet.CompProperties_RFTeleporterConsole">
+        <screenGraphic>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <shaderType>TransparentPostLight</shaderType>
+          <texPath>Things/Building/RimFleet/TeleporterConsole/RF_Console_MkI_Light</texPath>
+          <drawSize>(2.2,2.2)</drawSize>
+          <drawOffsetNorth>(0,0,0.2)</drawOffsetNorth>
+        </screenGraphic>
+      </li>
+    </comps>
+    <building>
+      <isEdifice>true</isEdifice>
+    </building>
+    <uiIconPath>Things/Building/RimFleet/TeleporterConsole/RF_Console_MkI_Icon</uiIconPath>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <placeWorkers>
+      <li>PlaceWorker_OnSubstructure</li>
+    </placeWorkers>
+  </ThingDef>
+</Defs>

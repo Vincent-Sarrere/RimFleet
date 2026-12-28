@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>RimFleet_Altar_Surak</defName>
+    <label>autel de Surak</label>
+    <description>Un autel sobre consacré aux enseignements de Surak. Les Vulcanoïdes y accomplissent les rites de logique, de maîtrise de soi et de promotion.</description>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <texPath>Things/Building/Misc/Altars/Altar1x3</texPath>
+      <drawSize>(3,1)</drawSize>
+      <shadowData>
+        <volume>(2.4, 1, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,1)</size>
+    <castEdgeShadows>true</castEdgeShadows>
+    <costStuffCount>100</costStuffCount>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>15000</WorkToBuild>
+      <Beauty>15</Beauty>
+      <StyleDominance>20</StyleDominance>
+    </statBases>
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2100</uiOrder>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <rotatable>true</rotatable>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Woody</li>
+    </stuffCategories>
+    <building>
+      <isEdifice>true</isEdifice>
+    </building>
+  </ThingDef>
+</Defs>

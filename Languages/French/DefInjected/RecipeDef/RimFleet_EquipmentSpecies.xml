@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_MakePhaser.label>fabriquer un phaser</RimFleet_MakePhaser.label>
+  <RimFleet_MakePhaser.description>Fabriquer un phaser RimFleet Mk I.</RimFleet_MakePhaser.description>
+  <RimFleet_MakePhaser.jobString>Fabrication d'un phaser.</RimFleet_MakePhaser.jobString>
+  <RimFleet_MakePlasmaRifle.label>fabriquer un fusil à plasma Mk I</RimFleet_MakePlasmaRifle.label>
+  <RimFleet_MakePlasmaRifle.description>Fabriquer un fusil à plasma RimFleet Mk I.</RimFleet_MakePlasmaRifle.description>
+  <RimFleet_MakePlasmaRifle.jobString>Fabrication d'un fusil à plasma.</RimFleet_MakePlasmaRifle.jobString>
+</LanguageData>

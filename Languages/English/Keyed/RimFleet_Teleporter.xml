@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_TP_RequiredPower>Required power: {0} W</RF_TP_RequiredPower>
+  <RF_TP_RecoveryProgress>Powered recovery: {0} / 72 h (paused when switched off or unpowered)</RF_TP_RecoveryProgress>
+  <RF_TP_OutOfRange>Destination out of range (maximum {0} tiles, positions projected onto the surface).</RF_TP_OutOfRange>
+  <RF_TP_ChooseDestinationDesc>Choose a world tile within {0} tiles (surface projection). Prepare a surface map or an existing orbital site, then choose an arrival area. Escape cancels targeting.</RF_TP_ChooseDestinationDesc>
+  <RF_TP_ManageDesc>View tracked travellers and stop tracking a colonist after confirmation. This removes access to RimFleet recall without moving or deleting the pawn.</RF_TP_ManageDesc>
+  <RF_TP_CloseDesc>Close a map created by RimFleet after confirmation. Player-associated pawns must be removed first. Any remaining equipment is abandoned.</RF_TP_CloseDesc>
+  <RF_TP_DestroyedRecovery>Teleporter destroyed: its contents are preserved by RimFleet recovery. Another release attempt will be made automatically.</RF_TP_DestroyedRecovery>
+  <RF_TP_ReleaseFailed>{0} item(s) remain aboard: unable to release.</RF_TP_ReleaseFailed>
+  <RF_TP_BoardRejected>Enter teleporter: {0}</RF_TP_BoardRejected>
+  <RF_TP_ManifestDead>Invalid manifest: {0} is no longer alive.</RF_TP_ManifestDead>
+  <RF_TP_ManifestDuplicate>Invalid manifest: {0} is listed more than once.</RF_TP_ManifestDuplicate>
+  <RF_TP_ManifestNotAboard>Invalid manifest: {0} is not held aboard.</RF_TP_ManifestNotAboard>
+  <RF_TP_SendPawnUnavailable>Unable to send: {0} is not an available player colonist.</RF_TP_SendPawnUnavailable>
+  <RF_TP_RecallPawnUnavailable>Unable to recall: {0} is not controllable on a map.</RF_TP_RecallPawnUnavailable>
+  <RF_TP_PawnCarrying>Unable to teleport: {0} is carrying a passenger or an item.</RF_TP_PawnCarrying>
+  <RF_TP_ClosePawnPresent>Cannot close: {0} is still in this area.</RF_TP_ClosePawnPresent>
+  <RF_TP_ClosePawnContained>Cannot close: {0} is still inside a container in this area.</RF_TP_ClosePawnContained>
+  <RF_TP_AttackConfirmation>Entering this site counts as an attack against {0}. Confirm teleportation?</RF_TP_AttackConfirmation>
+  <RF_TP_SentCount>Teleported {0} colonist(s).</RF_TP_SentCount>
+  <RF_TP_HeldBy>held by {0}</RF_TP_HeldBy>
+  <RF_TP_RemoveMenu>Stop tracking: {0} ({1})</RF_TP_RemoveMenu>
+  <RF_TP_RemoveConfirmation>Stop tracking {0} on this expedition?\n\nThis pawn will stay where they are, but RimFleet will no longer be able to recall them. This does not release them from captivity or change their faction.\n\nIf this is the last tracked traveller, the expedition ends and power consumption changes to {1} W.</RF_TP_RemoveConfirmation>
+  <RF_TP_TrackingRemoved>Stopped tracking {0}.</RF_TP_TrackingRemoved>
+  <RF_TP_RecallPawn>Recall {0}</RF_TP_RecallPawn>
+  <RF_TP_RecallGroup>Recall the {0} available colonists</RF_TP_RecallGroup>
+  <RF_TP_PassengerConfirmation>Recall {0} colonist(s) and {1}?\n\nThe passenger keeps their faction. An enemy remains hostile and may attack on arrival. No automatic capture or recruitment takes place. Returning ends the expedition.</RF_TP_PassengerConfirmation>
+  <RF_TP_RecalledCount>Recalled {0} person(s).</RF_TP_RecalledCount>
+  <RF_TP_CloseMenu>Close RimFleet area — tile {0}</RF_TP_CloseMenu>
+  <RF_TP_CloseConfirmation>Close the RimFleet expedition area on tile {0}?\n\nThe local map and its world marker will be removed. Any equipment, items, corpses or buildings left on this map will be abandoned. This action does not recover anything.\n\nCancel if you still want to explore the area or recover its contents.</RF_TP_CloseConfirmation>
+  <RF_TP_InspectRange>Controls: teleporter console\nRange: {0} world tiles (surface projection)</RF_TP_InspectRange>
+  <RF_TP_ConsoleRejected>Use console: {0}</RF_TP_ConsoleRejected>
+  <RF_TP_Operator>Operator: {0}</RF_TP_Operator>
+  <RF_TP_BoardAlive>The colonist must be alive and present on the map.</RF_TP_BoardAlive>
+  <RF_TP_BoardColonists>Only player colonists can board the teleporter.</RF_TP_BoardColonists>
+  <RF_TP_BoardFull>Maximum capacity reached (4).</RF_TP_BoardFull>
+  <RF_TP_BoardCarrying>Have the colonist put down what they are carrying first. Boarding with a carried passenger is not supported.</RF_TP_BoardCarrying>
+  <RF_TP_BoardError>Boarding error: the colonist is preserved aboard. Use the release command.</RF_TP_BoardError>
+  <RF_TP_BoardRollback>Unable to return to the ground: the colonist is preserved aboard.</RF_TP_BoardRollback>
+  <RF_TP_BoardFatal>ERROR: reload the test save without saving.</RF_TP_BoardFatal>
+  <RF_TP_BoardCancelled>Boarding cancelled; check the log.</RF_TP_BoardCancelled>
+  <RF_TP_Release>Release occupants</RF_TP_Release>
+  <RF_TP_ReleaseDesc>Cancel their wait and place them near the teleporter, even without power.</RF_TP_ReleaseDesc>
+  <RF_TP_Released>The contents of the teleporter have been released.</RF_TP_Released>
+  <RF_TP_BoardNoPath>Enter teleporter: no path</RF_TP_BoardNoPath>
+  <RF_TP_Board>Enter teleporter</RF_TP_Board>
+  <RF_TP_ExpeditionActive>Expedition in progress</RF_TP_ExpeditionActive>
+  <RF_TP_RecoveryDone>Recovery complete</RF_TP_RecoveryDone>
+  <RF_TP_Unavailable>Teleporter unavailable.</RF_TP_Unavailable>
+  <RF_TP_Busy>An operation is in progress.</RF_TP_Busy>
+  <RF_TP_OtherRegistered>Another teleporter is already registered.</RF_TP_OtherRegistered>
+  <RF_TP_PowerRequired>The teleporter must be powered and switched on.</RF_TP_PowerRequired>
+  <RF_TP_OperatorRequired>A colonist must operate a powered teleporter console on this map.</RF_TP_OperatorRequired>
+  <RF_TP_PocketMap>The teleporter must be on a world map, not a pocket map.</RF_TP_PocketMap>
+  <RF_TP_MountainRoof>Teleportation is blocked by thick mountain roofs.</RF_TP_MountainRoof>
+  <RF_TP_WorldLayer>This world layer is not supported.</RF_TP_WorldLayer>
+  <RF_TP_SurfacePosition>Unable to determine the world surface position.</RF_TP_SurfacePosition>
+  <RF_TP_InvalidTile>Choose a valid world tile.</RF_TP_InvalidTile>
+  <RF_TP_PlanetLayers>Only the surface and orbit of this planet are supported.</RF_TP_PlanetLayers>
+  <RF_TP_RangeCalculation>Unable to calculate the range to this destination.</RF_TP_RangeCalculation>
+  <RF_TP_OrbitalSite>Choose an existing asteroid or orbital site, not an empty space tile.</RF_TP_OrbitalSite>
+  <RF_TP_OrbitalObject>This orbital object is not an asteroid, a site or a player map.</RF_TP_OrbitalObject>
+  <RF_TP_AlreadyHere>The teleporter is already on this map.</RF_TP_AlreadyHere>
+  <RF_TP_SurfaceTile>This tile does not support a surface expedition.</RF_TP_SurfaceTile>
+  <RF_TP_SurfaceDestination>On the surface: only unoccupied tiles, RimFleet expeditions or player maps are allowed.</RF_TP_SurfaceDestination>
+  <RF_TP_ChooseDestination>Choose destination</RF_TP_ChooseDestination>
+  <RF_TP_Send>Teleport occupants</RF_TP_Send>
+  <RF_TP_SendDesc>Send up to four colonists aboard to the prepared area.</RF_TP_SendDesc>
+  <RF_TP_Recall>Recall colonists</RF_TP_Recall>
+  <RF_TP_RecallDesc>Recall colonists sent by RimFleet, within the current range.</RF_TP_RecallDesc>
+  <RF_TP_Manage>Manage expedition</RF_TP_Manage>
+  <RF_TP_Close>Close expedition area</RF_TP_Close>
+  <RF_TP_ChooseTile>Choose a world tile.</RF_TP_ChooseTile>
+  <RF_TP_InvalidDestination>Destination invalid or out of range.</RF_TP_InvalidDestination>
+  <RF_TP_ChooseArrival>Choose this destination, then its arrival area</RF_TP_ChooseArrival>
+  <RF_TP_PreparationFailed>Preparation failed. The occupants remain aboard.</RF_TP_PreparationFailed>
+  <RF_TP_MapGone>The map is no longer available.</RF_TP_MapGone>
+  <RF_TP_OrbitalArrival>Orbital destination: provide protection against vacuum and cold. Choose an area on walkable ground. Escape cancels.</RF_TP_OrbitalArrival>
+  <RF_TP_ArrivalCenter>Choose the centre of the arrival area. Escape cancels.</RF_TP_ArrivalCenter>
+  <RF_TP_ArrivalInvalid>Invalid arrival area or teleporter unavailable.</RF_TP_ArrivalInvalid>
+  <RF_TP_DestinationReady>Destination ready. Board the colonists, then use Teleport occupants.</RF_TP_DestinationReady>
+  <RF_TP_GroupSize>Between one and four colonists are required.</RF_TP_GroupSize>
+  <RF_TP_ContainerMissing>The teleporter container is unavailable.</RF_TP_ContainerMissing>
+  <RF_TP_ManifestMissing>Invalid manifest: missing colonist reference.</RF_TP_ManifestMissing>
+  <RF_TP_FinishExpedition>Finish the current expedition before departing again.</RF_TP_FinishExpedition>
+  <RF_TP_SetDestination>Choose a destination and its arrival area first.</RF_TP_SetDestination>
+  <RF_TP_ArrivalFull>The area no longer has enough free cells. Nobody departed.</RF_TP_ArrivalFull>
+  <RF_TP_DestinationChanged>The destination changed: confirm sending again.</RF_TP_DestinationChanged>
+  <RF_TP_SendCancelled>Sending cancelled: occupants returned aboard.</RF_TP_SendCancelled>
+  <RF_TP_SendFatal>RETURN ERROR: reload the test save without saving.</RF_TP_SendFatal>
+  <RF_TP_OnMap>on a map</RF_TP_OnMap>
+  <RF_TP_OffMap>off map</RF_TP_OffMap>
+  <RF_TP_NoTrackedTravellers>No travellers are still tracked. The expedition has ended.</RF_TP_NoTrackedTravellers>
+  <RF_TP_NotTracked>This colonist is no longer tracked by the expedition.</RF_TP_NotTracked>
+  <RF_TP_RecallPassenger>Recall group with a passenger...</RF_TP_RecallPassenger>
+  <RF_TP_NobodyToRecall>No sent colonists to recall.</RF_TP_NobodyToRecall>
+  <RF_TP_PassengerSpace>A free place is required: at most three colonists and one passenger.</RF_TP_PassengerSpace>
+  <RF_TP_TrackedSameMap>All colonists in the group must be tracked and present on the same map.</RF_TP_TrackedSameMap>
+  <RF_TP_AllTravellers>Returning with a passenger requires all travellers who are still tracked.</RF_TP_AllTravellers>
+  <RF_TP_ExpeditionMapUnavailable>The expedition map is unavailable, out of range or not permitted.</RF_TP_ExpeditionMapUnavailable>
+  <RF_TP_PassengerAlive>The passenger must be alive, out of their casket and present on the group's map.</RF_TP_PassengerAlive>
+  <RF_TP_PassengerHumanlike>Only a humanlike passenger is supported.</RF_TP_PassengerHumanlike>
+  <RF_TP_PassengerAlreadySent>This pawn is already part of the sent group.</RF_TP_PassengerAlreadySent>
+  <RF_TP_PassengerExcluded>Transporting prisoners, slaves or hosted pawns is not supported.</RF_TP_PassengerExcluded>
+  <RF_TP_PassengerCarrying>The passenger must first put down what they are carrying.</RF_TP_PassengerCarrying>
+  <RF_TP_NoFaction>no faction</RF_TP_NoFaction>
+  <RF_TP_NoPassenger>No eligible humanlike passenger on the expedition map.</RF_TP_NoPassenger>
+  <RF_TP_ReturnGroupSize>The return group must contain one to three colonists and one passenger, at most four people.</RF_TP_ReturnGroupSize>
+  <RF_TP_ReturnGroupInvalid>Invalid group: a person is missing or listed more than once.</RF_TP_ReturnGroupInvalid>
+  <RF_TP_PassengerMissing>The selected passenger is missing from the group.</RF_TP_PassengerMissing>
+  <RF_TP_RecallUnavailable>Unable to recall: a colonist is unavailable, out of range or on a pocket map.</RF_TP_RecallUnavailable>
+  <RF_TP_RecallFull>Not enough free cells near the teleporter.</RF_TP_RecallFull>
+  <RF_TP_RecallCancelled>Recall cancelled: colonists returned to their departure map.</RF_TP_RecallCancelled>
+  <RF_TP_RecallFatal>Return error: check the occupants and reload the test save without saving.</RF_TP_RecallFatal>
+  <RF_TP_CloseMapsOnly>Only RimFleet expedition maps that are still loaded can be closed.</RF_TP_CloseMapsOnly>
+  <RF_TP_CloseHome>Cannot close the map containing this teleporter.</RF_TP_CloseHome>
+  <RF_TP_WaitOperation>Wait for the current operation to finish.</RF_TP_WaitOperation>
+  <RF_TP_NoMapsToClose>No RimFleet expedition map to close.</RF_TP_NoMapsToClose>
+  <RF_TP_CloseUnavailable>Teleporter unavailable. Closure cancelled.</RF_TP_CloseUnavailable>
+  <RF_TP_MapClosed>RimFleet expedition area closed.</RF_TP_MapClosed>
+  <RF_TP_CloseError>Closure error: check the log and reload the test save without saving.</RF_TP_CloseError>
+  <RF_TP_DestinationSet>Destination prepared</RF_TP_DestinationSet>
+  <RF_TP_DestinationUnset>Destination not set</RF_TP_DestinationUnset>
+  <RF_TP_OperatorUnavailable>colonist unavailable or drafted</RF_TP_OperatorUnavailable>
+  <RF_TP_ConsoleUnpowered>console switched off or unpowered</RF_TP_ConsoleUnpowered>
+  <RF_TP_NoLinkedTeleporter>no Mk I on this map</RF_TP_NoLinkedTeleporter>
+  <RF_TP_OperatorNoPath>no path to the operator position</RF_TP_OperatorNoPath>
+  <RF_TP_ConsoleReserved>console already reserved</RF_TP_ConsoleReserved>
+  <RF_TP_UseConsole>Operate teleporter console</RF_TP_UseConsole>
+  <RF_TP_NoTeleporter>No Mk I teleporter on this map.</RF_TP_NoTeleporter>
+  <RF_TP_ConsoleOff>Console unpowered or switched off</RF_TP_ConsoleOff>
+  <RF_TP_NoOperator>No operator at the console</RF_TP_NoOperator>
+  <RF_TP_UniqueBuilt>A RimFleet teleporter already exists.</RF_TP_UniqueBuilt>
+  <RF_TP_UniquePlanned>A RimFleet teleporter or construction site already exists.</RF_TP_UniquePlanned>
+</LanguageData>

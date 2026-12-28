@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_MakePhaser.label>craft a phaser</RimFleet_MakePhaser.label>
+  <RimFleet_MakePhaser.description>Craft a RimFleet Mk I phaser.</RimFleet_MakePhaser.description>
+  <RimFleet_MakePhaser.jobString>Crafting a phaser.</RimFleet_MakePhaser.jobString>
+  <RimFleet_MakePlasmaRifle.label>craft a Mk I plasma rifle</RimFleet_MakePlasmaRifle.label>
+  <RimFleet_MakePlasmaRifle.description>Craft a RimFleet Mk I plasma rifle.</RimFleet_MakePlasmaRifle.description>
+  <RimFleet_MakePlasmaRifle.jobString>Crafting a plasma rifle.</RimFleet_MakePlasmaRifle.jobString>
+</LanguageData>

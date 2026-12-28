@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - SONS                                          -->
+  <!-- ========================================================= -->
+
+  <SoundDef>
+    <defName>RimFleet_PhaserShot</defName>
+
+    <context>MapOnly</context>
+
+    <maxSimultaneous>4</maxSimultaneous>
+
+    <subSounds>
+      <li>
+
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Weapons/Phaser/RimFleet_PhaserShot</clipPath>
+          </li>
+        </grains>
+
+        <!-- Volume du tir du Phaser -->
+        <volumeRange>
+          <min>30</min>
+          <max>30</max>
+        </volumeRange>
+
+      </li>
+    </subSounds>
+
+  </SoundDef>
+
+</Defs>

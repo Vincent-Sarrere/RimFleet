@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+  <!-- ============================= -->
+  <!-- Caste inspection tab          -->
+  <!-- ============================= -->
+
+  <RimFleet.CasteTitle>Vulcanoid caste</RimFleet.CasteTitle>
+
+  <RimFleet.CurrentCaste>Current caste</RimFleet.CurrentCaste>
+
+  <RimFleet.TabCaste>Caste</RimFleet.TabCaste>
+
+</LanguageData>

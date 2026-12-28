@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RF_PhotonTorpedoAmmo_MkI"]/statBases/MarketValue</xpath>
+    <value>
+      <MarketValue>800</MarketValue>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RF_PhotonLauncher_MkI"]/statBases</xpath>
+    <value>
+      <MarketValue>4500</MarketValue>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RF_Teleporter_MkI"]/statBases</xpath>
+    <value>
+      <MarketValue>15000</MarketValue>
+    </value>
+  </Operation>
+
+</Patch>

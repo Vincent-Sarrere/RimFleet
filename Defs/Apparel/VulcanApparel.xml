@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ========================= -->
+  <!-- RIMFLEET - VULCAN CASTES -->
+  <!-- ========================= -->
+
+  <!-- Cadet - gris -->
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_CadetShirt</defName>
+    <label>cadet shirt</label>
+    <description>A sober formal shirt worn by Vulcanoid cadets. "La logique s'apprend."</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>45</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Arms</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_CasteApparel</li>
+        <li>RimFleet_CasteShirt</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(170,170,170)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+      <displayPriority>500</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+  <!-- Élève - gris clair -->
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_EleveShirt</defName>
+    <label>student shirt</label>
+    <description>A sober formal shirt worn by Vulcanoid students. "Chaque vérité mérite d'être comprise."</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>45</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Arms</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_CasteApparel</li>
+        <li>RimFleet_CasteShirt</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(195,195,185)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+      <displayPriority>501</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+  <!-- Logicien - vert vulcain -->
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_LogicianShirt</defName>
+    <label>logician shirt</label>
+    <description>A green formal shirt worn by Vulcanoid logicians. "Les faits précèdent les émotions."</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>45</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Arms</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtRuffle/ShirtRuffle</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_CasteApparel</li>
+        <li>RimFleet_CasteShirt</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(45,105,70)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+      <displayPriority>502</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+ <!-- Maître - robe ivoire -->
+<ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+  <defName>RimFleet_Apparel_MasterRobe</defName>
+  <label>master robe</label>
+  <description>An ivory ceremonial robe worn by Vulcanoid masters. "La maîtrise de soi conduit à la sagesse."</description>
+
+  <graphicData>
+    <texPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+
+  <costStuffCount>100</costStuffCount>
+
+  <stuffCategories>
+    <li>Fabric</li>
+    <li>Leathery</li>
+  </stuffCategories>
+
+  <statBases>
+    <MaxHitPoints>100</MaxHitPoints>
+    <WorkToMake>20000</WorkToMake>
+    <Mass>0.75</Mass>
+    <EquipDelay>2</EquipDelay>
+  </statBases>
+
+  <apparel>
+    <bodyPartGroups>
+      <li>Torso</li>
+      <li>Neck</li>
+      <li>Shoulders</li>
+      <li>Arms</li>
+      <li>Legs</li>
+    </bodyPartGroups>
+
+    <wornGraphicPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</wornGraphicPath>
+
+    <layers>
+      <li>Shell</li>
+    </layers>
+
+    <tags>
+      <li>RimFleet_CasteApparel</li>
+      <li>RimFleet_VulcanRobe</li>
+    </tags>
+
+    <legsNakedUnlessCoveredBySomethingElse>true</legsNakedUnlessCoveredBySomethingElse>
+  </apparel>
+
+  <colorGenerator Class="ColorGenerator_Options">
+    <options>
+      <li><only>(225,220,195)</only></li>
+    </options>
+  </colorGenerator>
+
+  <thingCategories>
+    <li>ApparelNoble</li>
+  </thingCategories>
+
+  <recipeMaker>
+    <researchPrerequisite>NobleApparel</researchPrerequisite>
+    <displayPriority>510</displayPriority>
+  </recipeMaker>
+</ThingDef>
+
+
+  <!-- Diplomate - robe bleu nuit -->
+<ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+  <defName>RimFleet_Apparel_DiplomatRobe</defName>
+  <label>diplomat robe</label>
+  <description>A deep blue ceremonial robe worn by Vulcanoid diplomats. "La compréhension vaut mieux que le conflit."</description>
+
+  <graphicData>
+    <texPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+
+  <costStuffCount>100</costStuffCount>
+
+  <stuffCategories>
+    <li>Fabric</li>
+    <li>Leathery</li>
+  </stuffCategories>
+
+  <statBases>
+    <MaxHitPoints>100</MaxHitPoints>
+    <WorkToMake>20000</WorkToMake>
+    <Mass>0.75</Mass>
+    <EquipDelay>2</EquipDelay>
+  </statBases>
+
+  <apparel>
+    <bodyPartGroups>
+      <li>Torso</li>
+      <li>Neck</li>
+      <li>Shoulders</li>
+      <li>Arms</li>
+      <li>Legs</li>
+    </bodyPartGroups>
+
+    <wornGraphicPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</wornGraphicPath>
+
+    <layers>
+      <li>Shell</li>
+    </layers>
+
+    <tags>
+      <li>RimFleet_CasteApparel</li>
+      <li>RimFleet_VulcanRobe</li>
+    </tags>
+
+    <legsNakedUnlessCoveredBySomethingElse>true</legsNakedUnlessCoveredBySomethingElse>
+  </apparel>
+
+  <colorGenerator Class="ColorGenerator_Options">
+    <options>
+      <li><only>(25,45,95)</only></li>
+    </options>
+  </colorGenerator>
+
+  <thingCategories>
+    <li>ApparelNoble</li>
+  </thingCategories>
+
+  <recipeMaker>
+    <researchPrerequisite>NobleApparel</researchPrerequisite>
+    <displayPriority>511</displayPriority>
+  </recipeMaker>
+</ThingDef>
+
+
+  <!-- Ambassadeur - robe bordeaux -->
+<ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+  <defName>RimFleet_Apparel_AmbassadorRobe</defName>
+  <label>ambassador robe</label>
+  <description>A dark burgundy ceremonial robe worn by Vulcanoid ambassadors. "La paix est le fruit de la logique."</description>
+
+  <graphicData>
+    <texPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+
+  <costStuffCount>100</costStuffCount>
+
+  <stuffCategories>
+    <li>Fabric</li>
+    <li>Leathery</li>
+  </stuffCategories>
+
+  <statBases>
+    <MaxHitPoints>100</MaxHitPoints>
+    <WorkToMake>20000</WorkToMake>
+    <Mass>0.75</Mass>
+    <EquipDelay>2</EquipDelay>
+  </statBases>
+
+  <apparel>
+    <bodyPartGroups>
+      <li>Torso</li>
+      <li>Neck</li>
+      <li>Shoulders</li>
+      <li>Arms</li>
+      <li>Legs</li>
+    </bodyPartGroups>
+
+    <wornGraphicPath>RimFleet/Apparel/VulcanRobe/RobeVulcain</wornGraphicPath>
+
+    <layers>
+      <li>Shell</li>
+    </layers>
+
+    <tags>
+      <li>RimFleet_CasteApparel</li>
+      <li>RimFleet_VulcanRobe</li>
+    </tags>
+
+    <legsNakedUnlessCoveredBySomethingElse>true</legsNakedUnlessCoveredBySomethingElse>
+  </apparel>
+
+  <colorGenerator Class="ColorGenerator_Options">
+    <options>
+      <li><only>(95,25,35)</only></li>
+    </options>
+  </colorGenerator>
+
+  <thingCategories>
+    <li>ApparelNoble</li>
+  </thingCategories>
+
+  <recipeMaker>
+    <researchPrerequisite>NobleApparel</researchPrerequisite>
+    <displayPriority>512</displayPriority>
+  </recipeMaker>
+</ThingDef>
+
+
+  <!-- ========================= -->
+  <!-- RIMFLEET - STARFLEET     -->
+  <!-- ========================= -->
+
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_StarfleetCommand</defName>
+    <label>Starfleet command uniform</label>
+    <description>A yellow Starfleet-inspired uniform for command personnel.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>55</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SocialImpact>0.05</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_StarfleetUniform</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(210,175,55)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+      <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_StarfleetScience</defName>
+    <label>Starfleet science uniform</label>
+    <description>A blue Starfleet-inspired uniform for science and medical personnel.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>55</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MedicalTendQualityOffset>0.02</MedicalTendQualityOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_StarfleetUniform</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(55,95,155)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+      <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ApparelMakeableBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>RimFleet_Apparel_StarfleetSecurity</defName>
+    <label>Starfleet security uniform</label>
+    <description>A red Starfleet-inspired uniform for security and combat personnel.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>55</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.25</Mass>
+      <EquipDelay>1</EquipDelay>
+      <ArmorRating_Sharp>0.04</ArmorRating_Sharp>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/EltexShirt/EltexShirt</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RimFleet_StarfleetUniform</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li><only>(150,35,35)</only></li>
+      </options>
+    </colorGenerator>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+      <recipeMaker>
+      <researchPrerequisite>NobleApparel</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_TP_RequiredPower>Consommation demandée : {0} W</RF_TP_RequiredPower>
+  <RF_TP_RecoveryProgress>Récupération alimentée : {0} / 72 h (pause si éteint ou sans courant)</RF_TP_RecoveryProgress>
+  <RF_TP_OutOfRange>Destination hors portée (maximum {0} cases, positions projetées sur la surface).</RF_TP_OutOfRange>
+  <RF_TP_ChooseDestinationDesc>Choisir une case mondiale à {0} cases maximum (projection sur la surface). Surface ou site orbital existant : préparer sa carte puis choisir une zone d'arrivée. Échap annule le ciblage.</RF_TP_ChooseDestinationDesc>
+  <RF_TP_ManageDesc>Consulter les voyageurs suivis et retirer un colon du suivi après confirmation. Le retrait supprime son accès au rappel RimFleet, sans déplacer ni supprimer le personnage.</RF_TP_ManageDesc>
+  <RF_TP_CloseDesc>Ferme une carte créée par RimFleet après confirmation. Les personnages liés au joueur doivent d'abord en être retirés. Le matériel restant est abandonné.</RF_TP_CloseDesc>
+  <RF_TP_DestroyedRecovery>Téléporteur détruit : contenu conservé dans le secours RimFleet. Une nouvelle tentative de sortie sera effectuée automatiquement.</RF_TP_DestroyedRecovery>
+  <RF_TP_ReleaseFailed>{0} élément(s) restent à bord : sortie impossible.</RF_TP_ReleaseFailed>
+  <RF_TP_BoardRejected>Entrer dans le téléporteur : {0}</RF_TP_BoardRejected>
+  <RF_TP_ManifestDead>Manifeste invalide : {0} n'est plus vivant.</RF_TP_ManifestDead>
+  <RF_TP_ManifestDuplicate>Manifeste invalide : {0} figure plusieurs fois.</RF_TP_ManifestDuplicate>
+  <RF_TP_ManifestNotAboard>Manifeste invalide : {0} n'est pas détenu à bord.</RF_TP_ManifestNotAboard>
+  <RF_TP_SendPawnUnavailable>Envoi impossible : {0} n'est pas un colon du joueur disponible.</RF_TP_SendPawnUnavailable>
+  <RF_TP_RecallPawnUnavailable>Rappel impossible : {0} n'est pas contrôlable sur une carte.</RF_TP_RecallPawnUnavailable>
+  <RF_TP_PawnCarrying>Téléportation impossible : {0} porte un passager ou un objet.</RF_TP_PawnCarrying>
+  <RF_TP_ClosePawnPresent>Fermeture refusée : {0} est encore dans cette zone.</RF_TP_ClosePawnPresent>
+  <RF_TP_ClosePawnContained>Fermeture refusée : {0} est encore dans un conteneur de cette zone.</RF_TP_ClosePawnContained>
+  <RF_TP_AttackConfirmation>Entrer sur ce site est considéré comme une attaque contre {0}. Confirmer la téléportation ?</RF_TP_AttackConfirmation>
+  <RF_TP_SentCount>Téléportation effectuée : {0} colon(s).</RF_TP_SentCount>
+  <RF_TP_HeldBy>détenu par {0}</RF_TP_HeldBy>
+  <RF_TP_RemoveMenu>Retirer du suivi : {0} ({1})</RF_TP_RemoveMenu>
+  <RF_TP_RemoveConfirmation>Retirer {0} du suivi de l'expédition ?\n\nCe personnage restera où il se trouve, mais ne pourra plus être rappelé par RimFleet. Ce retrait ne le libère pas d'une captivité et ne change pas sa faction.\n\nS'il s'agit du dernier voyageur suivi, l'expédition se termine et la consommation passe à {1} W.</RF_TP_RemoveConfirmation>
+  <RF_TP_TrackingRemoved>Suivi retiré pour {0}.</RF_TP_TrackingRemoved>
+  <RF_TP_RecallPawn>Rappeler {0}</RF_TP_RecallPawn>
+  <RF_TP_RecallGroup>Rappeler les {0} colons disponibles</RF_TP_RecallGroup>
+  <RF_TP_PassengerConfirmation>Rappeler {0} colon(s) et {1} ?\n\nLe passager conservera sa faction. Un ennemi restera ennemi et pourra attaquer à l'arrivée. Aucune capture ni aucun recrutement automatique. Le retour termine l'expédition.</RF_TP_PassengerConfirmation>
+  <RF_TP_RecalledCount>Rappel effectué : {0} personne(s).</RF_TP_RecalledCount>
+  <RF_TP_CloseMenu>Fermer la zone RimFleet — case {0}</RF_TP_CloseMenu>
+  <RF_TP_CloseConfirmation>Fermer la zone d'expédition RimFleet de la case {0} ?\n\nLa carte locale et son marqueur mondial seront supprimés. Tout équipement, objet, cadavre ou bâtiment laissé sur cette carte sera abandonné. Cette action ne récupère aucun matériel.\n\nAnnulez si vous souhaitez encore explorer la zone ou récupérer son contenu.</RF_TP_CloseConfirmation>
+  <RF_TP_InspectRange>Commandes : console de téléportation\nPortée : {0} cases mondiales (surface projetée)</RF_TP_InspectRange>
+  <RF_TP_ConsoleRejected>Utiliser la console : {0}</RF_TP_ConsoleRejected>
+  <RF_TP_Operator>Opérateur : {0}</RF_TP_Operator>
+  <RF_TP_BoardAlive>Le colon doit être vivant et présent sur la carte.</RF_TP_BoardAlive>
+  <RF_TP_BoardColonists>Cette version transporte uniquement les colons du joueur.</RF_TP_BoardColonists>
+  <RF_TP_BoardFull>Capacité maximale atteinte (4).</RF_TP_BoardFull>
+  <RF_TP_BoardCarrying>Posez d'abord ce que le colon porte ; les passagers ne sont pas encore pris en charge.</RF_TP_BoardCarrying>
+  <RF_TP_BoardError>Erreur d'embarquement : colon conservé à bord. Utilisez la sortie.</RF_TP_BoardError>
+  <RF_TP_BoardRollback>Retour au sol impossible : colon conservé à bord.</RF_TP_BoardRollback>
+  <RF_TP_BoardFatal>ERREUR : recharger la sauvegarde de test sans enregistrer.</RF_TP_BoardFatal>
+  <RF_TP_BoardCancelled>Embarquement annulé ; consulter le journal.</RF_TP_BoardCancelled>
+  <RF_TP_Release>Faire sortir les occupants</RF_TP_Release>
+  <RF_TP_ReleaseDesc>Annule leur attente et les dépose près du téléporteur, même sans énergie.</RF_TP_ReleaseDesc>
+  <RF_TP_Released>Le contenu du téléporteur est sorti.</RF_TP_Released>
+  <RF_TP_BoardNoPath>Entrer dans le téléporteur : aucun chemin</RF_TP_BoardNoPath>
+  <RF_TP_Board>Entrer dans le téléporteur</RF_TP_Board>
+  <RF_TP_ExpeditionActive>Expédition en cours</RF_TP_ExpeditionActive>
+  <RF_TP_RecoveryDone>Récupération terminée</RF_TP_RecoveryDone>
+  <RF_TP_Unavailable>Téléporteur indisponible.</RF_TP_Unavailable>
+  <RF_TP_Busy>Une opération est en cours.</RF_TP_Busy>
+  <RF_TP_OtherRegistered>Un autre téléporteur est déjà enregistré.</RF_TP_OtherRegistered>
+  <RF_TP_PowerRequired>Le téléporteur doit être alimenté et allumé.</RF_TP_PowerRequired>
+  <RF_TP_OperatorRequired>Un colon doit utiliser une console de téléportation alimentée sur cette carte.</RF_TP_OperatorRequired>
+  <RF_TP_PocketMap>Le téléporteur doit être sur une carte mondiale, hors carte de poche.</RF_TP_PocketMap>
+  <RF_TP_MountainRoof>Téléportation impossible sous un toit de montagne épais.</RF_TP_MountainRoof>
+  <RF_TP_WorldLayer>Cette couche mondiale n'est pas prise en charge.</RF_TP_WorldLayer>
+  <RF_TP_SurfacePosition>Impossible de déterminer la position mondiale de surface.</RF_TP_SurfacePosition>
+  <RF_TP_InvalidTile>Choisissez une case mondiale valide.</RF_TP_InvalidTile>
+  <RF_TP_PlanetLayers>Seules la surface et l'orbite de cette planète sont prises en charge.</RF_TP_PlanetLayers>
+  <RF_TP_RangeCalculation>Impossible de calculer la portée de cette destination.</RF_TP_RangeCalculation>
+  <RF_TP_OrbitalSite>Choisissez un astéroïde ou un site orbital existant, pas une case d'espace vide.</RF_TP_OrbitalSite>
+  <RF_TP_OrbitalObject>Cet objet orbital n'est pas un astéroïde, un site ou une carte du joueur.</RF_TP_OrbitalObject>
+  <RF_TP_AlreadyHere>Le téléporteur se trouve déjà sur cette carte.</RF_TP_AlreadyHere>
+  <RF_TP_SurfaceTile>Cette case ne permet pas une expédition de surface.</RF_TP_SurfaceTile>
+  <RF_TP_SurfaceDestination>En surface : terrain libre, expédition RimFleet ou carte du joueur uniquement.</RF_TP_SurfaceDestination>
+  <RF_TP_ChooseDestination>Choisir la destination</RF_TP_ChooseDestination>
+  <RF_TP_Send>Téléporter les occupants</RF_TP_Send>
+  <RF_TP_SendDesc>Envoie jusqu'à quatre colons embarqués vers la zone préparée.</RF_TP_SendDesc>
+  <RF_TP_Recall>Rappeler les colons</RF_TP_Recall>
+  <RF_TP_RecallDesc>Rappelle les colons envoyés par RimFleet, dans la limite de portée actuelle.</RF_TP_RecallDesc>
+  <RF_TP_Manage>Gérer l'expédition</RF_TP_Manage>
+  <RF_TP_Close>Fermer une zone d'expédition</RF_TP_Close>
+  <RF_TP_ChooseTile>Choisissez une case mondiale.</RF_TP_ChooseTile>
+  <RF_TP_InvalidDestination>Destination invalide ou hors portée.</RF_TP_InvalidDestination>
+  <RF_TP_ChooseArrival>Choisir cette destination puis sa zone d'arrivée</RF_TP_ChooseArrival>
+  <RF_TP_PreparationFailed>Préparation échouée. Les occupants restent à bord.</RF_TP_PreparationFailed>
+  <RF_TP_MapGone>La carte n'est plus disponible.</RF_TP_MapGone>
+  <RF_TP_OrbitalArrival>Destination orbitale : prévoyez une protection contre le vide et le froid. Choisissez une zone sur un sol praticable. Échap pour annuler.</RF_TP_OrbitalArrival>
+  <RF_TP_ArrivalCenter>Choisissez le centre de la zone d'arrivée. Échap pour annuler.</RF_TP_ArrivalCenter>
+  <RF_TP_ArrivalInvalid>Zone d'arrivée invalide ou téléporteur indisponible.</RF_TP_ArrivalInvalid>
+  <RF_TP_DestinationReady>Destination prête. Embarquez les colons puis utilisez Téléporter les occupants.</RF_TP_DestinationReady>
+  <RF_TP_GroupSize>Il faut entre un et quatre colons.</RF_TP_GroupSize>
+  <RF_TP_ContainerMissing>Le conteneur du téléporteur est indisponible.</RF_TP_ContainerMissing>
+  <RF_TP_ManifestMissing>Manifeste invalide : référence de colon manquante.</RF_TP_ManifestMissing>
+  <RF_TP_FinishExpedition>Terminez l'expédition en cours avant un nouveau départ.</RF_TP_FinishExpedition>
+  <RF_TP_SetDestination>Choisissez d'abord une destination et sa zone d'arrivée.</RF_TP_SetDestination>
+  <RF_TP_ArrivalFull>La zone n'a plus assez de cellules libres. Personne n'est parti.</RF_TP_ArrivalFull>
+  <RF_TP_DestinationChanged>La destination a changé : confirmez à nouveau l'envoi.</RF_TP_DestinationChanged>
+  <RF_TP_SendCancelled>Envoi annulé : occupants remis à bord.</RF_TP_SendCancelled>
+  <RF_TP_SendFatal>ERREUR DE RETOUR : recharger la sauvegarde de test sans enregistrer.</RF_TP_SendFatal>
+  <RF_TP_OnMap>sur une carte</RF_TP_OnMap>
+  <RF_TP_OffMap>hors carte</RF_TP_OffMap>
+  <RF_TP_NoTrackedTravellers>Aucun voyageur encore suivi. L'expédition est terminée.</RF_TP_NoTrackedTravellers>
+  <RF_TP_NotTracked>Ce colon n'est plus suivi par l'expédition.</RF_TP_NotTracked>
+  <RF_TP_RecallPassenger>Rappeler le groupe avec un passager...</RF_TP_RecallPassenger>
+  <RF_TP_NobodyToRecall>Aucun colon envoyé à rappeler.</RF_TP_NobodyToRecall>
+  <RF_TP_PassengerSpace>Il faut une place libre : au maximum trois colons et un passager.</RF_TP_PassengerSpace>
+  <RF_TP_TrackedSameMap>Tous les colons du groupe doivent être suivis et présents sur la même carte.</RF_TP_TrackedSameMap>
+  <RF_TP_AllTravellers>Le retour avec passager doit réunir tous les voyageurs encore suivis.</RF_TP_AllTravellers>
+  <RF_TP_ExpeditionMapUnavailable>La carte de l'expédition est indisponible, hors portée ou non autorisée.</RF_TP_ExpeditionMapUnavailable>
+  <RF_TP_PassengerAlive>Le passager doit être vivant, sorti de son caisson et présent sur la carte du groupe.</RF_TP_PassengerAlive>
+  <RF_TP_PassengerHumanlike>Ce premier jalon accepte uniquement un passager humanoïde.</RF_TP_PassengerHumanlike>
+  <RF_TP_PassengerAlreadySent>Ce personnage fait déjà partie du groupe envoyé.</RF_TP_PassengerAlreadySent>
+  <RF_TP_PassengerExcluded>Le transport des prisonniers, esclaves et personnages hébergés n'est pas inclus dans ce jalon.</RF_TP_PassengerExcluded>
+  <RF_TP_PassengerCarrying>Le passager doit d'abord poser ce qu'il porte.</RF_TP_PassengerCarrying>
+  <RF_TP_NoFaction>sans faction</RF_TP_NoFaction>
+  <RF_TP_NoPassenger>Aucun passager humanoïde admissible sur la carte de l'expédition.</RF_TP_NoPassenger>
+  <RF_TP_ReturnGroupSize>Le retour doit contenir un à trois colons et un passager, quatre personnes maximum.</RF_TP_ReturnGroupSize>
+  <RF_TP_ReturnGroupInvalid>Groupe invalide : personne absente ou présente plusieurs fois.</RF_TP_ReturnGroupInvalid>
+  <RF_TP_PassengerMissing>Le passager sélectionné manque dans le groupe.</RF_TP_PassengerMissing>
+  <RF_TP_RecallUnavailable>Rappel impossible : colon indisponible, hors portée ou sur une carte de poche.</RF_TP_RecallUnavailable>
+  <RF_TP_RecallFull>Pas assez de cellules libres près du téléporteur.</RF_TP_RecallFull>
+  <RF_TP_RecallCancelled>Rappel annulé : colons revenus sur leur carte de départ.</RF_TP_RecallCancelled>
+  <RF_TP_RecallFatal>Erreur de retour : vérifier les occupants et recharger la sauvegarde de test sans enregistrer.</RF_TP_RecallFatal>
+  <RF_TP_CloseMapsOnly>Seules les cartes d'expédition RimFleet encore chargées peuvent être fermées.</RF_TP_CloseMapsOnly>
+  <RF_TP_CloseHome>Impossible de fermer la carte qui porte ce téléporteur.</RF_TP_CloseHome>
+  <RF_TP_WaitOperation>Attendez la fin de l'opération en cours.</RF_TP_WaitOperation>
+  <RF_TP_NoMapsToClose>Aucune carte d'expédition RimFleet à fermer.</RF_TP_NoMapsToClose>
+  <RF_TP_CloseUnavailable>Téléporteur indisponible. Fermeture annulée.</RF_TP_CloseUnavailable>
+  <RF_TP_MapClosed>Zone d'expédition RimFleet fermée.</RF_TP_MapClosed>
+  <RF_TP_CloseError>Erreur de fermeture : consulter le journal et recharger la sauvegarde de test sans enregistrer.</RF_TP_CloseError>
+  <RF_TP_DestinationSet>Destination préparée</RF_TP_DestinationSet>
+  <RF_TP_DestinationUnset>Destination non définie</RF_TP_DestinationUnset>
+  <RF_TP_OperatorUnavailable>colon indisponible ou mobilisé</RF_TP_OperatorUnavailable>
+  <RF_TP_ConsoleUnpowered>console éteinte ou non alimentée</RF_TP_ConsoleUnpowered>
+  <RF_TP_NoLinkedTeleporter>aucun Mk I sur cette carte</RF_TP_NoLinkedTeleporter>
+  <RF_TP_OperatorNoPath>aucun chemin vers le poste opérateur</RF_TP_OperatorNoPath>
+  <RF_TP_ConsoleReserved>console déjà réservée</RF_TP_ConsoleReserved>
+  <RF_TP_UseConsole>Utiliser la console de téléportation</RF_TP_UseConsole>
+  <RF_TP_NoTeleporter>Aucun téléporteur Mk I sur cette carte.</RF_TP_NoTeleporter>
+  <RF_TP_ConsoleOff>Console non alimentée ou éteinte</RF_TP_ConsoleOff>
+  <RF_TP_NoOperator>Aucun opérateur au poste</RF_TP_NoOperator>
+  <RF_TP_UniqueBuilt>Un téléporteur RimFleet existe déjà.</RF_TP_UniqueBuilt>
+  <RF_TP_UniquePlanned>Un téléporteur RimFleet ou un chantier existe déjà.</RF_TP_UniquePlanned>
+</LanguageData>

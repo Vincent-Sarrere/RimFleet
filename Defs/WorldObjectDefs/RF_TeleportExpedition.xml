@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <WorldObjectDef>
+    <defName>RF_TeleportExpedition</defName>
+    <label>zone d'expédition RimFleet</label>
+    <description>Carte de surface préparée par le téléporteur RimFleet. Cette version conserve la carte après le départ des colons.</description>
+    <worldObjectClass>RimWorld.Planet.MapParent</worldObjectClass>
+    <canHaveMap>true</canHaveMap>
+    <canHaveFaction>false</canHaveFaction>
+    <saved>true</saved>
+    <selectable>true</selectable>
+    <mapGenerator>Encounter</mapGenerator>
+    <texture>World/WorldObjects/RoutePlannerWaypoint</texture>
+  </WorldObjectDef>
+</Defs>

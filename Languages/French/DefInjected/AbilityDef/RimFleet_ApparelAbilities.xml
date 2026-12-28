@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Ability_EmotionalDiscipline.label>discipline émotionnelle</RimFleet_Ability_EmotionalDiscipline.label>
+  <RimFleet_Ability_EmotionalDiscipline.description>Le Vulcanoïde renforce sa maîtrise émotionnelle. Son seuil de rupture mentale diminue de 5 points de pourcentage pendant une journée. Réutilisable après une journée.</RimFleet_Ability_EmotionalDiscipline.description>
+  <RimFleet_Ability_LogicalConcentration.label>concentration logique</RimFleet_Ability_LogicalConcentration.label>
+  <RimFleet_Ability_LogicalConcentration.description>Le Vulcanoïde ordonne ses pensées. Pendant une journée, sa vitesse de recherche augmente de 20 points de pourcentage et son facteur global d'apprentissage de 10 points. Réutilisable après une journée.</RimFleet_Ability_LogicalConcentration.description>
+  <RimFleet_Ability_MasterPresence.label>présence du Maître</RimFleet_Ability_MasterPresence.label>
+  <RimFleet_Ability_MasterPresence.description>Le Maître apaise les colons libres de sa faction présents sur la carte. Leur seuil de rupture mentale diminue de 10 points de pourcentage pendant une journée. Réutilisable après cinq jours.</RimFleet_Ability_MasterPresence.description>
+  <RimFleet_Ability_DiplomaticPresence.label>présence diplomatique</RimFleet_Ability_DiplomaticPresence.label>
+  <RimFleet_Ability_DiplomaticPresence.description>Le diplomate guide les échanges des colons libres de sa faction présents sur la carte. Leur impact social et leur capacité de négociation augmentent de 10 points de pourcentage pendant une journée. Réutilisable après cinq jours.</RimFleet_Ability_DiplomaticPresence.description>
+  <RimFleet_Ability_VoiceOfSurak.label>voix de Surak</RimFleet_Ability_VoiceOfSurak.label>
+  <RimFleet_Ability_VoiceOfSurak.description>L'Ambassadeur transmet les enseignements de Surak aux colons libres de sa faction présents sur la carte. Leur seuil de rupture mentale diminue de 10 points de pourcentage pendant une journée. Réutilisable après trois jours.</RimFleet_Ability_VoiceOfSurak.description>
+</LanguageData>

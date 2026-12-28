@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ============================== -->
+  <!-- DISCIPLINE ÉMOTIONNELLE        -->
+  <!-- ============================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_EmotionalDiscipline</defName>
+    <label>discipline émotionnelle</label>
+
+    <description>Le Vulcanoïde concentre son esprit afin de renforcer temporairement sa maîtrise émotionnelle.</description>
+
+    <hediffClass>HediffWithComps</hediffClass>
+
+    <isBad>false</isBad>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>
+          <min>60000</min>
+          <max>60000</max>
+        </disappearsAfterTicks>
+
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+
+  <!-- ============================== -->
+  <!-- CONCENTRATION LOGIQUE          -->
+  <!-- ============================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_LogicalConcentration</defName>
+    <label>concentration logique</label>
+
+    <description>Une concentration mentale intense améliore temporairement les facultés d'analyse et d'apprentissage de ce Vulcanoïde.</description>
+
+    <hediffClass>HediffWithComps</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <label>concentré</label>
+
+        <statOffsets>
+          <ResearchSpeed>0.20</ResearchSpeed>
+          <GlobalLearningFactor>0.10</GlobalLearningFactor>
+        </statOffsets>
+      </li>
+    </stages>
+
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>
+          <min>60000</min>
+          <max>60000</max>
+        </disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+
+
+  <!-- ============================== -->
+  <!-- PRÉSENCE DU MAÎTRE             -->
+  <!-- Aptitude collective            -->
+  <!-- ============================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_MasterPresence</defName>
+    <label>sérénité de Surak</label>
+
+    <description>Les enseignements de Surak renforcent temporairement la maîtrise émotionnelle et la stabilité mentale de ce colon.</description>
+
+    <hediffClass>HediffWithComps</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <label>guidé par Surak</label>
+
+        <statOffsets>
+          <MentalBreakThreshold>-0.10</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>
+          <min>60000</min>
+          <max>60000</max>
+        </disappearsAfterTicks>
+
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+
+  <!-- ============================== -->
+  <!-- PRÉSENCE DIPLOMATIQUE          -->
+  <!-- ============================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_DiplomaticPresence</defName>
+    <label>présence diplomatique</label>
+
+    <description>L'influence d'un diplomate vulcanoïde favorise temporairement la maîtrise du discours, la médiation et la négociation.</description>
+
+    <hediffClass>HediffWithComps</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <label>influence diplomatique</label>
+
+        <statOffsets>
+          <SocialImpact>0.10</SocialImpact>
+          <NegotiationAbility>0.10</NegotiationAbility>
+        </statOffsets>
+      </li>
+    </stages>
+
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>
+          <min>60000</min>
+          <max>60000</max>
+        </disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>RF_PhotonLauncherGun_MkI</defName>
+    <recipeMaker Inherit="False" IsNull="True" />
+    <smeltable>false</smeltable>
+    <label>Mk I photon launcher gun</label>
+    <description>Internal weapon of the RimFleet Mk I photon torpedo launcher.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/PhotonLauncher_Turret</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>1</Mass>
+      <RangedWeapon_Cooldown>4.1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>RimFleet.Weapons.Verb_RimFleetPhotonTorpedo</verbClass>
+        <label>photon salvo</label>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RimFleet_Projectile_PhotonTorpedoMkI</defaultProjectile>
+        <warmupTime>0.5</warmupTime>
+        <range>70</range>
+        <minRange>12</minRange>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RF_PhotonLauncher_MkI</defName>
+    <label>Mk I photon torpedo launcher</label>
+    <description>Ship-mounted photon turret designed for gravship defense. Its twin launch tubes fire photon torpedoes at medium and long range.
+
+The magazine holds four torpedoes. After delivery by a colonist, one torpedo is loaded per hour, even without power. A single shot is possible when only one torpedo is ready.
+
+Range: 12–70 cells. Power required to fire: 1,000 W.</description>
+    <thingClass>RimFleet.Weapons.Building_RimFleetPhotonLauncher</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Things/Building/Security/PhotonLauncher_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <costList>
+      <Steel>200</Steel>
+      <Plasteel>80</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <designationCategory>Security</designationCategory>
+    <researchPrerequisites>
+      <li>BeamWeapons</li>
+    </researchPrerequisites>
+    <uiIconPath>Things/Building/Security/PhotonLauncher_Icon</uiIconPath>
+    <placeWorkers>
+      <li>PlaceWorker_OnSubstructure</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1000</basePowerConsumption>
+      </li>
+    </comps>
+    <building>
+      <isEdifice>true</isEdifice>
+      <turretTopDrawSize>2</turretTopDrawSize>
+      <turretGunDef>RF_PhotonLauncherGun_MkI</turretGunDef>
+      <turretBurstCooldownTime>4.1</turretBurstCooldownTime>
+    </building>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <JobDef>
+    <defName>RF_EnterTeleporter</defName>
+    <driverClass>RimFleet.JobDriver_EnterTeleporter</driverClass>
+    <reportString>entre dans le téléporteur.</reportString>
+  </JobDef>
+
+</Defs>

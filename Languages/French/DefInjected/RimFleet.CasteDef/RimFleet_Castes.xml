@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+  <RimFleet_Caste_Cadet.label>cadet</RimFleet_Caste_Cadet.label>
+  <RimFleet_Caste_Cadet.description>Premier niveau de la formation vulcanoïde. Le cadet apprend les principes fondamentaux de logique, de discipline et de maîtrise de soi.</RimFleet_Caste_Cadet.description>
+
+  <RimFleet_Caste_Student.label>élève</RimFleet_Caste_Student.label>
+  <RimFleet_Caste_Student.description>Vulcanoïde engagé dans l'étude structurée des enseignements de Surak.</RimFleet_Caste_Student.description>
+
+  <RimFleet_Caste_Logician.label>logicien</RimFleet_Caste_Logician.label>
+  <RimFleet_Caste_Logician.description>Vulcanoïde ayant acquis une maîtrise reconnue du raisonnement logique et de la discipline personnelle.</RimFleet_Caste_Logician.description>
+
+  <RimFleet_Caste_Master.label>maître</RimFleet_Caste_Master.label>
+  <RimFleet_Caste_Master.description>Vulcanoïde ayant atteint un degré supérieur de maîtrise intellectuelle, mentale et philosophique.</RimFleet_Caste_Master.description>
+
+  <RimFleet_Caste_Diplomat.label>diplomate</RimFleet_Caste_Diplomat.label>
+  <RimFleet_Caste_Diplomat.description>Vulcanoïde spécialisé dans la médiation, la négociation et les relations entre cultures.</RimFleet_Caste_Diplomat.description>
+
+  <RimFleet_Caste_Ambassador.label>ambassadeur</RimFleet_Caste_Ambassador.label>
+  <RimFleet_Caste_Ambassador.description>Plus haut rang de la branche diplomatique vulcanoïde. L'ambassadeur représente son peuple auprès des autres civilisations.</RimFleet_Caste_Ambassador.description>
+
+</LanguageData>

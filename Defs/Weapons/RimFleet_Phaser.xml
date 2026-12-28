@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - PHASER MK I                                   -->
+  <!-- ========================================================= -->
+
+
+  <!-- ========================================================= -->
+  <!-- PROJECTILE                                                -->
+  <!-- ========================================================= -->
+
+  <!--
+    Projectile énergétique du Phaser Mk I.
+
+    Aucun dégât permanent n'est infligé par le projectile.
+
+    La logique de neutralisation est gérée par :
+    RimFleet.Weapons.Projectile_RimFleetPhaser
+
+    Comportement validé en jeu :
+    - Humanoïde : étourdi
+    - Petit animal : étourdi
+    - Petit mécanoïde : étourdi
+    - Gros animal : non étourdi, non blessé,
+      mais réagit à l'agression
+  -->
+
+  <ThingDef ParentName="BaseBullet">
+
+    <defName>RimFleet_Projectile_Phaser</defName>
+
+    <label>phaser beam</label>
+
+    <thingClass>RimFleet.Weapons.Projectile_RimFleetPhaser</thingClass>
+
+
+    <!-- ===================================================== -->
+    <!-- GRAPHISME DU PROJECTILE                              -->
+    <!-- ===================================================== -->
+
+    <!--
+      Fichier attendu :
+
+      Textures/Things/Projectile/RimFleet_PhaserBolt.png
+    -->
+
+    <graphicData>
+
+      <texPath>Things/Projectile/RimFleet_PhaserBolt</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <!-- Taille validée en jeu -->
+      <drawSize>0.4</drawSize>
+
+    </graphicData>
+
+
+    <!-- ===================================================== -->
+    <!-- COMPORTEMENT DU PROJECTILE                           -->
+    <!-- ===================================================== -->
+
+    <projectile>
+
+      <!--
+        DamageDef nécessaire au projectile vanilla.
+
+        damageAmountBase reste à zéro :
+        le Phaser ne provoque aucune blessure permanente.
+      -->
+
+      <damageDef>Blunt</damageDef>
+
+      <damageAmountBase>0</damageAmountBase>
+
+      <speed>70</speed>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- ========================================================= -->
+  <!-- ARME : PHASER MK I                                       -->
+  <!-- ========================================================= -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+
+    <defName>RimFleet_Phaser</defName>
+
+    <!-- Fabrication définie par la RecipeDef explicite RimFleet. -->
+    <recipeMaker Inherit="False" IsNull="True" />
+
+    <label>phaser</label>
+
+    <!-- IMPORTANT : conserver la description sur une seule ligne -->
+    <description>Arme énergétique de neutralisation. Elle étourdit les humanoïdes, les petits animaux et les petits mécanoïdes, mais reste inefficace contre les créatures et machines trop massives.</description>
+
+
+    <!-- ===================================================== -->
+    <!-- GRAPHISME DE L'ARME                                  -->
+    <!-- ===================================================== -->
+
+    <graphicData>
+
+      <texPath>Things/Item/Equipment/WeaponRanged/RimFleet_Phaser</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <!-- Taille validée en jeu -->
+      <drawSize>0.40</drawSize>
+
+    </graphicData>
+
+
+    <!-- ===================================================== -->
+    <!-- COÛT DE FABRICATION                                  -->
+    <!-- ===================================================== -->
+
+    <!--
+      Coût du Phaser Mk I :
+
+      - 50 plastaciers
+      - 1 composant industriel
+      - 1 composant avancé
+
+      ComponentSpacer est le defName RimWorld
+      du composant avancé.
+    -->
+
+    <costList>
+
+      <Plasteel>50</Plasteel>
+
+      <ComponentIndustrial>1</ComponentIndustrial>
+
+      <ComponentSpacer>1</ComponentSpacer>
+
+    </costList>
+
+
+    <!-- ===================================================== -->
+    <!-- INTERACTION                                          -->
+    <!-- ===================================================== -->
+
+    <soundInteract>Interact_Rifle</soundInteract>
+
+
+    <!-- ===================================================== -->
+    <!-- TAGS                                                 -->
+    <!-- ===================================================== -->
+
+    <weaponTags>
+
+      <li>IndustrialGunBasic</li>
+
+    </weaponTags>
+
+
+    <!-- ===================================================== -->
+    <!-- STATISTIQUES                                         -->
+    <!-- ===================================================== -->
+
+    <statBases>
+
+      <!-- Temps de fabrication validé : 6000 -->
+      <WorkToMake>6000</WorkToMake>
+
+      <Mass>0.8</Mass>
+
+      <AccuracyTouch>0.90</AccuracyTouch>
+
+      <AccuracyShort>0.85</AccuracyShort>
+
+      <AccuracyMedium>0.70</AccuracyMedium>
+
+      <AccuracyLong>0.55</AccuracyLong>
+
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+
+    </statBases>
+
+
+    <!-- ===================================================== -->
+    <!-- TIR                                                  -->
+    <!-- ===================================================== -->
+
+    <verbs>
+
+      <li>
+
+        <verbClass>Verb_Shoot</verbClass>
+
+        <!--
+          Important :
+          MVCF utilise ce label pour générer correctement
+          le gizmo de ciblage de l'arme.
+        -->
+
+        <label>tir de phaser</label>
+
+        <hasStandardCommand>true</hasStandardCommand>
+
+        <defaultProjectile>RimFleet_Projectile_Phaser</defaultProjectile>
+
+        <warmupTime>0.5</warmupTime>
+
+        <range>22</range>
+
+        <!-- Son RimFleet validé en jeu -->
+        <soundCast>RimFleet_PhaserShot</soundCast>
+
+      </li>
+
+    </verbs>
+
+  </ThingDef>
+
+</Defs>

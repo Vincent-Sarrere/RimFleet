@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_Teleporter_MkI.label>téléporteur RimFleet Mk I</RF_Teleporter_MkI.label>
+  <RF_Teleporter_MkI.description>Plateforme de téléportation RimFleet Mk I pilotée par une console. Une expédition à la fois. Après son retour, sa consommation diminue de 20 000 W à 2 500 W en 72 heures alimentées. Installation sur sous-structure de gravship.</RF_Teleporter_MkI.description>
+  <RF_TeleporterConsole_MkI.label>console de téléportation RimFleet Mk I</RF_TeleporterConsole_MkI.label>
+  <RF_TeleporterConsole_MkI.description>Console de commande du téléporteur RimFleet Mk I présent sur la même carte. Un colon doit utiliser son poste opérateur pour envoyer ou rappeler des voyageurs.</RF_TeleporterConsole_MkI.description>
+</LanguageData>

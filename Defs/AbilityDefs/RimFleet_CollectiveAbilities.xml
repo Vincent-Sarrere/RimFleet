@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ============================== -->
+  <!-- PRESENCE DU MAITRE             -->
+  <!-- ============================== -->
+
+  <AbilityDef>
+    <defName>RimFleet_Ability_MasterPresence</defName>
+    <label>présence du Maître</label>
+    <description>Le Maître vulcanoïde projette une sérénité disciplinée sur l'ensemble de la colonie. Pendant une journée, les colons présents sur la carte résistent davantage aux ruptures mentales.</description>
+
+    <!-- Icône provisoire déjà présente dans le mod. -->
+    <iconPath>UI/Abilities/RimFleet_EmotionalDiscipline</iconPath>
+
+    <!-- Cinq jours RimWorld. -->
+    <cooldownTicksRange>300000~300000</cooldownTicksRange>
+
+    <targetRequired>false</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimFleet.CompProperties_AbilityApplyHediffToMapColonists">
+        <colonistHediff>RimFleet_Hediff_MasterPresence</colonistHediff>
+        <durationTicks>60000</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+
+
+  <!-- ============================== -->
+  <!-- PRESENCE DIPLOMATIQUE          -->
+  <!-- ============================== -->
+
+  <AbilityDef>
+    <defName>RimFleet_Ability_DiplomaticPresence</defName>
+    <label>présence diplomatique</label>
+    <description>Le diplomate vulcanoïde organise les échanges de la colonie avec calme et méthode. Pendant une journée, les colons présents sur la carte bénéficient d'un meilleur impact social et d'une meilleure capacité de négociation.</description>
+
+    <!-- Icône provisoire déjà présente dans le mod. -->
+    <iconPath>UI/Abilities/RimFleet_LogicalConcentration</iconPath>
+
+    <!-- Cinq jours RimWorld. -->
+    <cooldownTicksRange>300000~300000</cooldownTicksRange>
+
+    <targetRequired>false</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimFleet.CompProperties_AbilityApplyHediffToMapColonists">
+        <colonistHediff>RimFleet_Hediff_DiplomaticPresence</colonistHediff>
+        <durationTicks>60000</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+  
+</Defs>

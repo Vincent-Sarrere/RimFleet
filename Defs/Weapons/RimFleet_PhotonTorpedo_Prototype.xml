@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RimFleet_Projectile_PhotonTorpedoMkI</defName>
+    <label>Mk I photon torpedo</label>
+    <thingClass>RimFleet.Weapons.Projectile_RimFleetPhotonTorpedo</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/RimFleet_PhaserBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>45</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

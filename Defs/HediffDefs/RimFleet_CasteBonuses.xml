@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ================================================== -->
+  <!-- ELEVE                                              -->
+  <!-- ================================================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_CasteBonus_Student</defName>
+    <label>discipline de l'élève</label>
+    <description>Les études vulcanoïdes développent progressivement les facultés d'apprentissage.</description>
+
+    <hediffClass>RimFleet.Hediff_CasteMarker</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>0.05</GlobalLearningFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+
+  <!-- ================================================== -->
+  <!-- LOGICIEN                                           -->
+  <!-- ================================================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_CasteBonus_Logician</defName>
+    <label>discipline du logicien</label>
+    <description>La maîtrise de la logique améliore les capacités d'analyse et de recherche.</description>
+
+    <hediffClass>RimFleet.Hediff_CasteMarker</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.10</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+
+  <!-- ================================================== -->
+  <!-- MAITRE                                             -->
+  <!-- ================================================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_CasteBonus_Master</defName>
+    <label>maîtrise vulcanoïde</label>
+    <description>Une discipline mentale supérieure renforce la sensibilité psychique et la capacité d'analyse.</description>
+
+    <hediffClass>RimFleet.Hediff_CasteMarker</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+
+  <!-- ================================================== -->
+  <!-- DIPLOMATE                                          -->
+  <!-- ================================================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_CasteBonus_Diplomat</defName>
+    <label>discipline diplomatique</label>
+    <description>La formation diplomatique améliore les capacités de négociation et l'influence sociale.</description>
+
+    <hediffClass>RimFleet.Hediff_CasteMarker</hediffClass>
+
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <NegotiationAbility>0.10</NegotiationAbility>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+
+  <!-- ================================================== -->
+  <!-- AMBASSADEUR                                        -->
+  <!-- ================================================== -->
+
+  <HediffDef>
+    <defName>RimFleet_Hediff_CasteBonus_Ambassador</defName>
+    <label>autorité de l'ambassadeur</label>
+    <description>L'expérience diplomatique d'un ambassadeur vulcanoïde renforce considérablement son influence.</description>
+
+   <hediffClass>RimFleet.Hediff_CasteMarker</hediffClass>
+   
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <SocialImpact>0.10</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

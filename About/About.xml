@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimFleet</name>
+  <author>Mr F</author>
+  <packageId>mrf.rimfleet</packageId>
+
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>Royalty</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Ideology</packageId>
+      <displayName>Ideology</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Odyssey</packageId>
+      <displayName>Odyssey</displayName>
+    </li>
+  </modDependencies>
+
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+
+  <description><![CDATA[RimFleet — RimWorld 1.6
+
+Mod inspiré de Star Trek, construit autour des mécanismes vanilla et DLC.
+
+Contenu :
+- Xénotype vulcanoïde et six castes, de Cadet à Maître ou Ambassadeur.
+- Promotions à l'initiative du joueur, cérémonie à l'autel de Surak et discipline de caste.
+- Capacités, bonus passifs, six tenues de caste et trois uniformes Starfleet.
+- Téléporteur de gravship et console : quatre places, expédition et rappel.
+- Phaser paralysant, fusil à plasma et lance-torpilles photonique avec munitions physiques.
+- Textes français et anglais ; finalisation des traductions en cours.
+
+Requis : Harmony, Royalty, Ideology, Biotech et Odyssey.
+Configuration de référence : Core et les cinq extensions, Anomaly compris.
+
+Version de travail en consolidation. Les factions, spécialités et bouclier énergétique ne font pas partie du contenu actuel.
+
+English
+
+A Star Trek-inspired mod built around RimWorld and DLC systems. Adds a Vulcanoid xenotype, six castes with player-initiated promotions, caste abilities and apparel, a four-person gravship teleporter, a phaser, a plasma rifle and a photon torpedo launcher with physical ammunition.
+
+Requires Harmony, Royalty, Ideology, Biotech and Odyssey. French and English texts are included; translation work is ongoing. Development build under consolidation. Factions, specializations and an energy shield are not included.]]></description>
+</ModMetaData>

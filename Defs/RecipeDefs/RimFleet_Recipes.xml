@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - RECETTES                                      -->
+  <!-- ========================================================= -->
+
+
+  <!-- ========================================================= -->
+  <!-- PHASER MK I                                               -->
+  <!-- ========================================================= -->
+
+  <RecipeDef>
+
+    <defName>RimFleet_MakePhaser</defName>
+
+    <label>fabriquer un phaser</label>
+
+    <description>Fabriquer un Phaser Mk I RimFleet.</description>
+
+    <jobString>Fabrication d'un phaser.</jobString>
+
+
+    <!-- ===================================================== -->
+    <!-- TRAVAIL                                              -->
+    <!-- ===================================================== -->
+
+    <workAmount>6000</workAmount>
+
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+
+    <workSkill>Crafting</workSkill>
+
+    <effectWorking>Smith</effectWorking>
+
+    <soundWorking>Recipe_Smith</soundWorking>
+
+    <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+
+
+    <!-- ===================================================== -->
+    <!-- ÉTABLI                                               -->
+    <!-- ===================================================== -->
+
+    <recipeUsers>
+
+      <li>FabricationBench</li>
+
+    </recipeUsers>
+
+
+    <!-- ===================================================== -->
+    <!-- INGRÉDIENTS                                          -->
+    <!-- ===================================================== -->
+
+    <ingredients>
+
+      <!-- 50 plastaciers -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+
+
+      <!-- 1 composant industriel -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+
+
+      <!-- 1 composant avancé -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+
+    </ingredients>
+
+
+    <!-- ===================================================== -->
+    <!-- FILTRE FIXE                                          -->
+    <!-- ===================================================== -->
+
+    <fixedIngredientFilter>
+
+      <thingDefs>
+
+        <li>Plasteel</li>
+
+        <li>ComponentIndustrial</li>
+
+        <li>ComponentSpacer</li>
+
+      </thingDefs>
+
+    </fixedIngredientFilter>
+
+
+    <!-- ===================================================== -->
+    <!-- PRODUIT                                              -->
+    <!-- ===================================================== -->
+
+    <products>
+
+      <RimFleet_Phaser>1</RimFleet_Phaser>
+
+    </products>
+
+
+    <!-- ===================================================== -->
+    <!-- COMPÉTENCE                                           -->
+    <!-- ===================================================== -->
+
+    <skillRequirements>
+
+      <Crafting>8</Crafting>
+
+    </skillRequirements>
+
+
+    <!-- ===================================================== -->
+    <!-- RECHERCHE                                            -->
+    <!-- ===================================================== -->
+
+    <researchPrerequisite>BeamWeapons</researchPrerequisite>
+
+  </RecipeDef>
+
+
+
+  <!-- ========================================================= -->
+  <!-- PLASMA RIFLE MK I                                         -->
+  <!-- ========================================================= -->
+
+  <RecipeDef>
+
+    <defName>RimFleet_MakePlasmaRifle</defName>
+
+    <label>fabriquer un fusil à plasma</label>
+
+    <description>Fabriquer un Fusil à plasma Mk I RimFleet.</description>
+
+    <jobString>Fabrication d'un fusil à plasma.</jobString>
+
+
+    <!-- ===================================================== -->
+    <!-- TRAVAIL                                              -->
+    <!-- ===================================================== -->
+
+    <workAmount>6000</workAmount>
+
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+
+    <workSkill>Crafting</workSkill>
+
+    <effectWorking>Smith</effectWorking>
+
+    <soundWorking>Recipe_Smith</soundWorking>
+
+    <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+
+
+    <!-- ===================================================== -->
+    <!-- ÉTABLI                                               -->
+    <!-- ===================================================== -->
+
+    <recipeUsers>
+
+      <li>FabricationBench</li>
+
+    </recipeUsers>
+
+
+    <!-- ===================================================== -->
+    <!-- INGRÉDIENTS                                          -->
+    <!-- ===================================================== -->
+
+    <ingredients>
+
+      <!-- 100 aciers -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+
+
+      <!-- 100 plastaciers -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+
+
+      <!-- 20 uraniums -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+
+
+      <!-- 50 unités de chemfuel -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+
+
+      <!-- 1 composant avancé -->
+
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+
+    </ingredients>
+
+
+    <!-- ===================================================== -->
+    <!-- FILTRE FIXE                                          -->
+    <!-- ===================================================== -->
+
+    <fixedIngredientFilter>
+
+      <thingDefs>
+
+        <li>Steel</li>
+
+        <li>Plasteel</li>
+
+        <li>Uranium</li>
+
+        <li>Chemfuel</li>
+
+        <li>ComponentSpacer</li>
+
+      </thingDefs>
+
+    </fixedIngredientFilter>
+
+
+    <!-- ===================================================== -->
+    <!-- PRODUIT                                              -->
+    <!-- ===================================================== -->
+
+    <products>
+
+      <RimFleet_PlasmaRifle>1</RimFleet_PlasmaRifle>
+
+    </products>
+
+
+    <!-- ===================================================== -->
+    <!-- COMPÉTENCE                                           -->
+    <!-- ===================================================== -->
+
+    <skillRequirements>
+
+      <Crafting>8</Crafting>
+
+    </skillRequirements>
+
+
+    <!-- ===================================================== -->
+    <!-- RECHERCHE                                            -->
+    <!-- ===================================================== -->
+
+    <researchPrerequisite>BeamWeapons</researchPrerequisite>
+
+  </RecipeDef>
+
+</Defs>

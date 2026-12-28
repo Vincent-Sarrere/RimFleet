@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+<RF_Caste_Error_NotEligiblePawn>{0} n'est pas un colon libre éligible au système de castes RimFleet.</RF_Caste_Error_NotEligiblePawn>
+
+<RF_Caste_Requirement_NotPlayerFaction>Le pawn doit appartenir à la faction du joueur.</RF_Caste_Requirement_NotPlayerFaction>
+<RF_Caste_Requirement_Prisoner>Un prisonnier ne peut pas être promu dans le système de castes RimFleet.</RF_Caste_Requirement_Prisoner>
+<RF_Caste_Requirement_Slave>Un esclave ne peut pas être promu dans le système de castes RimFleet.</RF_Caste_Requirement_Slave>
+
+  <!-- ============================= -->
+  <!-- Erreurs générales             -->
+  <!-- ============================= -->
+
+  <RF_Caste_Error_NoPawn>Aucun pawn n'a été fourni.</RF_Caste_Error_NoPawn>
+
+  <RF_Caste_Error_NotVulcanoid>{0} n'est pas un Vulcanoïde.</RF_Caste_Error_NotVulcanoid>
+
+  <RF_Caste_Error_ComponentUnavailable>Le registre des castes RimFleet est indisponible.</RF_Caste_Error_ComponentUnavailable>
+
+  <RF_Caste_Error_NoStartingCaste>Aucune caste initiale RimFleet n'est définie.</RF_Caste_Error_NoStartingCaste>
+
+  <RF_Caste_Error_NoTargetCaste>Aucune caste de destination n'a été fournie.</RF_Caste_Error_NoTargetCaste>
+
+  <RF_Caste_Error_PawnUnavailable>{0} n'est plus en état d'être élevé ou rétrogradé.</RF_Caste_Error_PawnUnavailable>
+
+
+  <!-- ============================= -->
+  <!-- Attribution initiale          -->
+  <!-- ============================= -->
+
+  <RF_Caste_Error_AlreadyAssigned>{0} possède déjà une caste.</RF_Caste_Error_AlreadyAssigned>
+
+
+  <!-- ============================= -->
+  <!-- Lettres                       -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromotionLetterLabel>Élévation de caste</RF_Caste_PromotionLetterLabel>
+
+  <RF_Caste_DemotionLetterLabel>Révision de caste</RF_Caste_DemotionLetterLabel>
+
+
+  <!-- ============================= -->
+  <!-- Élévation                     -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromotionSuccess>{0} a démontré la discipline, la maîtrise émotionnelle et l'engagement nécessaires pour entrer dans la caste de {1}.
+
+Cette élévation est désormais reconnue par la communauté vulcanoïde.</RF_Caste_PromotionSuccess>
+
+
+  <!-- ============================= -->
+  <!-- Rétrogradation                -->
+  <!-- ============================= -->
+
+  <RF_Caste_DemotionSuccess>{0} ne satisfait plus aux exigences de la caste de {1} et retourne à la caste de {2}.
+
+Cette décision constitue une réévaluation objective de sa progression.</RF_Caste_DemotionSuccess>
+
+  <RF_Caste_DemotionSuccessWithReason>{0} ne satisfait plus aux exigences de la caste de {1} et retourne à la caste de {2}.
+
+Motif :
+{3}
+
+Cette décision constitue une réévaluation objective de sa progression.</RF_Caste_DemotionSuccessWithReason>
+
+
+  <!-- ============================= -->
+  <!-- Gizmo d'élévation             -->
+  <!-- ============================= -->
+
+  <RF_Caste_PromoteGizmoLabel>Réaliser l'élévation</RF_Caste_PromoteGizmoLabel>
+
+  <RF_Caste_PromoteGizmoDescription>Commencer le rite d'élévation vers une caste vulcanoïde supérieure.</RF_Caste_PromoteGizmoDescription>
+
+  <RF_Caste_PromotionPossible>Éligible à une élévation vers la caste de {0}.</RF_Caste_PromotionPossible>
+
+  <RF_Caste_MultiplePromotionPaths>Plusieurs voies d'élévation sont possibles :</RF_Caste_MultiplePromotionPaths>
+
+  <RF_Caste_BecomeCaste>Entrer dans la caste de {0}</RF_Caste_BecomeCaste>
+
+
+  <!-- ============================= -->
+  <!-- Autel et rite de Surak        -->
+  <!-- ============================= -->
+
+  <RF_Caste_AltarRequired>L'élévation doit être accomplie à proximité d'un Autel de Surak.</RF_Caste_AltarRequired>
+
+  <RF_Caste_NoUsableAltar>Aucun Autel de Surak accessible et disponible n'a été trouvé.</RF_Caste_NoUsableAltar>
+
+  <RF_Caste_RiteInvalidTarget>La caste visée par ce rite d'élévation est invalide.</RF_Caste_RiteInvalidTarget>
+
+  <RF_Caste_RiteMissingForCaste>Aucun rite d'élévation n'est défini pour entrer dans la caste de {0}.</RF_Caste_RiteMissingForCaste>
+
+  <RF_Caste_RiteCouldNotStart>{0} ne peut pas commencer le rite d'élévation.</RF_Caste_RiteCouldNotStart>
+
+  <RF_Caste_RitePromotionSuccess>La cérémonie est achevée.
+
+{0} entre désormais dans la caste de {1}.</RF_Caste_RitePromotionSuccess>
+
+
+  <!-- ============================= -->
+  <!-- Onglet d'inspection caste     -->
+  <!-- ============================= -->
+
+  <RF_Caste_TabLabel>Caste</RF_Caste_TabLabel>
+
+  <RF_Caste_Title>Caste vulcanoïde</RF_Caste_Title>
+
+  <RF_Caste_Current>Caste actuelle</RF_Caste_Current>
+
+  <RF_Caste_NoCaste>Aucune caste attribuée.</RF_Caste_NoCaste>
+
+  <RF_Caste_AvailablePromotions>Élévations accessibles</RF_Caste_AvailablePromotions>
+
+  <RF_Caste_NoFurtherPromotion>Aucune élévation supplémentaire.</RF_Caste_NoFurtherPromotion>
+
+  <RF_Caste_Apparel>Tenue de caste</RF_Caste_Apparel>
+
+  <RF_Caste_LockedPromotion>Promotion vers {0} — conditions non remplies :</RF_Caste_LockedPromotion>
+
+
+  <!-- ============================= -->
+  <!-- Conditions structurelles      -->
+  <!-- ============================= -->
+
+  <RF_Caste_Requirement_InvalidPawn>Pawn invalide.</RF_Caste_Requirement_InvalidPawn>
+
+  <RF_Caste_Requirement_PawnUnavailable>Le pawn est mort ou indisponible.</RF_Caste_Requirement_PawnUnavailable>
+
+  <RF_Caste_Requirement_NotVulcanoid>Seuls les Vulcanoïdes peuvent accéder aux castes RimFleet.</RF_Caste_Requirement_NotVulcanoid>
+
+  <RF_Caste_Requirement_InvalidTarget>Caste cible invalide.</RF_Caste_Requirement_InvalidTarget>
+
+  <RF_Caste_Requirement_NoCurrentCaste>Aucune caste actuelle n'est enregistrée.</RF_Caste_Requirement_NoCurrentCaste>
+
+  <RF_Caste_Requirement_TargetNotAccessible>La caste de {0} n'est pas accessible depuis la caste actuelle.</RF_Caste_Requirement_TargetNotAccessible>
+
+  <RF_Caste_Requirement_NoProgressRecord>Les données de progression ne sont pas encore disponibles.</RF_Caste_Requirement_NoProgressRecord>
+
+
+  <!-- ============================= -->
+  <!-- Conditions de progression     -->
+  <!-- ============================= -->
+
+  <RF_Caste_Requirement_Tenure>Ancienneté insuffisante : {0}/{1} jours ({2} jours restants).</RF_Caste_Requirement_Tenure>
+
+  <RF_Caste_Requirement_ProgressSamples>Données de progression insuffisantes : {0}/{1} jours observés.</RF_Caste_Requirement_ProgressSamples>
+
+  <RF_Caste_Requirement_Meditation>Méditation quotidienne moyenne insuffisante : {0}/{1}.</RF_Caste_Requirement_Meditation>
+
+  <RF_Caste_Requirement_Mood>Humeur moyenne inférieure au niveau requis : {0}/{1}.</RF_Caste_Requirement_Mood>
+
+  <RF_Caste_Requirement_MentalBreak>Crise mentale récente : la dernière crise remonte à {0} jours ; {1} jours de stabilité sont requis ({2} jours restants).</RF_Caste_Requirement_MentalBreak>
+
+  <RF_Caste_Requirement_Skill>Compétence {0} insuffisante : niveau {1}/{2}.</RF_Caste_Requirement_Skill>
+
+<RF_Caste_Offense_Grave>Faute grave : {0}</RF_Caste_Offense_Grave>
+<RF_Caste_Offense_Major>Faute majeure : {0}</RF_Caste_Offense_Major>
+
+<RF_Caste_OffenseDetail_DirectCannibalism>consommation volontaire directe de chair humaine.</RF_Caste_OffenseDetail_DirectCannibalism>
+<RF_Caste_OffenseDetail_ButcheredHuman>dépeçage d'un cadavre humain.</RF_Caste_OffenseDetail_ButcheredHuman>
+<RF_Caste_OffenseDetail_HarvestedOrgan>prélèvement d'un organe humain.</RF_Caste_OffenseDetail_HarvestedOrgan>
+<RF_Caste_OffenseDetail_Enslavement>asservissement d'un prisonnier.</RF_Caste_OffenseDetail_Enslavement>
+<RF_Caste_OffenseDetail_ExecutedInnocentPrisoner>exécution d'un prisonnier innocent.</RF_Caste_OffenseDetail_ExecutedInnocentPrisoner>
+<RF_Caste_OffenseDetail_ExecutedGuest>exécution d'un invité.</RF_Caste_OffenseDetail_ExecutedGuest>
+<RF_Caste_OffenseDetail_ExecutedColonist>exécution d'un colon.</RF_Caste_OffenseDetail_ExecutedColonist>
+<RF_Caste_OffenseDetail_FireStarting>incendie volontaire pendant une crise pyromane.</RF_Caste_OffenseDetail_FireStarting>
+  <RF_Caste_OffenseDetail_UnjustifiedKilling>Homicide injustifié.</RF_Caste_OffenseDetail_UnjustifiedKilling>
+  
+</LanguageData>

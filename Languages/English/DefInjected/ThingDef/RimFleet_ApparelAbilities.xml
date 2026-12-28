@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Apparel_CadetShirt.label>cadet shirt</RimFleet_Apparel_CadetShirt.label>
+  <RimFleet_Apparel_CadetShirt.description>A sober grey formal shirt worn by Vulcanoid cadets. "Logic can be learned."</RimFleet_Apparel_CadetShirt.description>
+  <RimFleet_Apparel_EleveShirt.label>student shirt</RimFleet_Apparel_EleveShirt.label>
+  <RimFleet_Apparel_EleveShirt.description>A light grey formal shirt worn by Vulcanoid students. "Every truth deserves to be understood."</RimFleet_Apparel_EleveShirt.description>
+  <RimFleet_Apparel_LogicianShirt.label>logician shirt</RimFleet_Apparel_LogicianShirt.label>
+  <RimFleet_Apparel_LogicianShirt.description>A green formal shirt worn by Vulcanoid logicians. "Facts come before emotions."</RimFleet_Apparel_LogicianShirt.description>
+  <RimFleet_Apparel_MasterRobe.label>Master's robe</RimFleet_Apparel_MasterRobe.label>
+  <RimFleet_Apparel_MasterRobe.description>An ivory ceremonial robe worn by Vulcanoid Masters. "Self-control leads to wisdom."</RimFleet_Apparel_MasterRobe.description>
+  <RimFleet_Apparel_DiplomatRobe.label>diplomat's robe</RimFleet_Apparel_DiplomatRobe.label>
+  <RimFleet_Apparel_DiplomatRobe.description>A midnight blue ceremonial robe worn by Vulcanoid diplomats. "Understanding is better than conflict."</RimFleet_Apparel_DiplomatRobe.description>
+  <RimFleet_Apparel_AmbassadorRobe.label>ambassador's robe</RimFleet_Apparel_AmbassadorRobe.label>
+  <RimFleet_Apparel_AmbassadorRobe.description>A burgundy ceremonial robe worn by Vulcanoid ambassadors. "Peace is the fruit of logic."</RimFleet_Apparel_AmbassadorRobe.description>
+  <RimFleet_Apparel_StarfleetCommand.label>Starfleet command uniform</RimFleet_Apparel_StarfleetCommand.label>
+  <RimFleet_Apparel_StarfleetCommand.description>A yellow Starfleet-inspired uniform for command personnel.</RimFleet_Apparel_StarfleetCommand.description>
+  <RimFleet_Apparel_StarfleetScience.label>Starfleet science uniform</RimFleet_Apparel_StarfleetScience.label>
+  <RimFleet_Apparel_StarfleetScience.description>A blue Starfleet-inspired uniform for science and medical personnel.</RimFleet_Apparel_StarfleetScience.description>
+  <RimFleet_Apparel_StarfleetSecurity.label>Starfleet security uniform</RimFleet_Apparel_StarfleetSecurity.label>
+  <RimFleet_Apparel_StarfleetSecurity.description>A red Starfleet-inspired uniform for security and combat personnel.</RimFleet_Apparel_StarfleetSecurity.description>
+</LanguageData>

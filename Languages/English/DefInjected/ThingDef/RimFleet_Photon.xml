@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RF_PhotonLauncher_MkI.label>Mk I photon torpedo launcher</RF_PhotonLauncher_MkI.label>
+  <RF_PhotonLauncher_MkI.description>Ship-mounted photon turret designed for gravship defense. Its twin launch tubes fire photon torpedoes at medium and long range.
+
+The magazine holds four torpedoes. After delivery by a colonist, one torpedo is loaded per hour, even without power. A single shot is possible when only one torpedo is ready.
+
+Range: 12–70 cells. Power required to fire: 1,000 W.</RF_PhotonLauncher_MkI.description>
+  <RF_PhotonLauncherGun_MkI.label>Mk I photon launcher gun</RF_PhotonLauncherGun_MkI.label>
+  <RF_PhotonLauncherGun_MkI.description>Internal weapon of the RimFleet Mk I photon torpedo launcher.</RF_PhotonLauncherGun_MkI.description>
+  <RF_PhotonLauncherGun_MkI.verbs.0.label>photon salvo</RF_PhotonLauncherGun_MkI.verbs.0.label>
+  <RF_PhotonTorpedoAmmo_MkI.label>Mk I photon torpedo (ammunition)</RF_PhotonTorpedoAmmo_MkI.label>
+  <RF_PhotonTorpedoAmmo_MkI.description>Physical ammunition for the Mk I photon torpedo launcher. Delivered by colonists before internal loading.</RF_PhotonTorpedoAmmo_MkI.description>
+  <RimFleet_Projectile_PhotonTorpedoMkI.label>Mk I photon torpedo</RimFleet_Projectile_PhotonTorpedoMkI.label>
+</LanguageData>

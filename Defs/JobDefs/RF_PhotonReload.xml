@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>RF_ReloadPhotonLauncher</defName>
+    <driverClass>RimFleet.Weapons.JobDriver_ReloadPhotonLauncher</driverClass>
+    <reportString>Resupplying the photon torpedo launcher.</reportString>
+  </JobDef>
+</Defs>

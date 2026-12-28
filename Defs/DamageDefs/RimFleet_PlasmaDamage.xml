@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - PLASMA DAMAGE                                 -->
+  <!-- ========================================================= -->
+
+  <!--
+    DamageDef du Plasma RimFleet.
+
+    Base :
+    - hérite du DamageDef Beam vanilla ;
+    - utilise l'armure Sharp au lieu de Heat ;
+    - traverse les boucliers vanilla.
+
+    Le passage de Heat à Sharp a permis au Plasma
+    d'infliger des dégâts au Militor lors des essais.
+
+    La gestion de l'incendie est assurée séparément
+    par le patch Harmony RimFleet dédié au Plasma.
+  -->
+
+  <DamageDef ParentName="Beam">
+
+    <defName>RimFleet_Plasma</defName>
+
+    <label>plasma</label>
+
+
+    <!-- ===================================================== -->
+    <!-- ARMURE                                               -->
+    <!-- ===================================================== -->
+
+    <!--
+      Beam vanilla utilise Heat.
+
+      Le Plasma RimFleet utilise Sharp afin de rester
+      efficace contre les mécanoïdes.
+    -->
+
+    <armorCategory>Sharp</armorCategory>
+
+
+    <!-- ===================================================== -->
+    <!-- BOUCLIERS                                            -->
+    <!-- ===================================================== -->
+
+    <!-- Traverse les boucliers vanilla -->
+
+    <ignoreShields>true</ignoreShields>
+
+  </DamageDef>
+
+</Defs>

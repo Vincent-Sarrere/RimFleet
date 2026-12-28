@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- ============================== -->
+  <!-- VOIX DE SURAK                  -->
+  <!-- ============================== -->
+
+  <ThoughtDef>
+    <defName>RimFleet_Thought_VoiceOfSurak</defName>
+    <label>voix de Surak</label>
+    <description>La présence de l'ambassadeur rappelle les enseignements de Surak et apaise l'esprit des Vulcanoïdes.</description>
+
+    <thoughtClass>Thought_Memory</thoughtClass>
+
+    <!-- Une journée RimWorld. -->
+    <durationDays>1</durationDays>
+
+    <!-- Protection XML supplémentaire contre le cumul. -->
+    <stackLimit>1</stackLimit>
+
+    <stages>
+      <li>
+        <label>guidé par la voix de Surak</label>
+        <description>Les paroles de l'ambassadeur ont ravivé la sérénité et la confiance dans les enseignements de Surak.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

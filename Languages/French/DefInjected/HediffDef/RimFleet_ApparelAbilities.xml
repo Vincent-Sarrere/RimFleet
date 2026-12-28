@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Hediff_EmotionalDiscipline.label>discipline émotionnelle</RimFleet_Hediff_EmotionalDiscipline.label>
+  <RimFleet_Hediff_EmotionalDiscipline.description>La maîtrise émotionnelle de ce Vulcanoïde réduit son seuil de rupture mentale de 5 points de pourcentage pendant une journée.</RimFleet_Hediff_EmotionalDiscipline.description>
+  <RimFleet_Hediff_LogicalConcentration.label>concentration logique</RimFleet_Hediff_LogicalConcentration.label>
+  <RimFleet_Hediff_LogicalConcentration.description>Pendant une journée, la vitesse de recherche de ce Vulcanoïde augmente de 20 points de pourcentage et son facteur global d'apprentissage de 10 points.</RimFleet_Hediff_LogicalConcentration.description>
+  <RimFleet_Hediff_MasterPresence.label>sérénité de Surak</RimFleet_Hediff_MasterPresence.label>
+  <RimFleet_Hediff_MasterPresence.description>Les enseignements de Surak réduisent le seuil de rupture mentale de ce colon de 10 points de pourcentage pendant une journée.</RimFleet_Hediff_MasterPresence.description>
+  <RimFleet_Hediff_DiplomaticPresence.label>présence diplomatique</RimFleet_Hediff_DiplomaticPresence.label>
+  <RimFleet_Hediff_DiplomaticPresence.description>L'influence diplomatique augmente l'impact social et la capacité de négociation de ce colon de 10 points de pourcentage pendant une journée.</RimFleet_Hediff_DiplomaticPresence.description>
+  <RimFleet_Hediff_CasteBonus_Student.label>discipline de l'élève</RimFleet_Hediff_CasteBonus_Student.label>
+  <RimFleet_Hediff_CasteBonus_Student.description>Les études vulcanoïdes augmentent le facteur global d'apprentissage de 5 points de pourcentage.</RimFleet_Hediff_CasteBonus_Student.description>
+  <RimFleet_Hediff_CasteBonus_Logician.label>discipline du logicien</RimFleet_Hediff_CasteBonus_Logician.label>
+  <RimFleet_Hediff_CasteBonus_Logician.description>La maîtrise de la logique augmente la vitesse de recherche de 10 points de pourcentage.</RimFleet_Hediff_CasteBonus_Logician.description>
+  <RimFleet_Hediff_CasteBonus_Master.label>maîtrise vulcanoïde</RimFleet_Hediff_CasteBonus_Master.label>
+  <RimFleet_Hediff_CasteBonus_Master.description>Une discipline mentale supérieure augmente la sensibilité psychique de 10 points de pourcentage.</RimFleet_Hediff_CasteBonus_Master.description>
+  <RimFleet_Hediff_CasteBonus_Diplomat.label>discipline diplomatique</RimFleet_Hediff_CasteBonus_Diplomat.label>
+  <RimFleet_Hediff_CasteBonus_Diplomat.description>La formation diplomatique augmente la capacité de négociation de 10 points de pourcentage.</RimFleet_Hediff_CasteBonus_Diplomat.description>
+  <RimFleet_Hediff_CasteBonus_Ambassador.label>autorité de l'ambassadeur</RimFleet_Hediff_CasteBonus_Ambassador.label>
+  <RimFleet_Hediff_CasteBonus_Ambassador.description>L'expérience diplomatique augmente l'impact social de 10 points de pourcentage.</RimFleet_Hediff_CasteBonus_Ambassador.description>
+  <RimFleet_Hediff_LogicalConcentration.stages.0.label>concentré</RimFleet_Hediff_LogicalConcentration.stages.0.label>
+  <RimFleet_Hediff_MasterPresence.stages.0.label>guidé par Surak</RimFleet_Hediff_MasterPresence.stages.0.label>
+  <RimFleet_Hediff_DiplomaticPresence.stages.0.label>influence diplomatique</RimFleet_Hediff_DiplomaticPresence.stages.0.label>
+</LanguageData>

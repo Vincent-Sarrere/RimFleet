@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>RimFleet_RitualSpot_Surak</defName>
+    <label>point de rite de Surak</label>
+    <description>Un emplacement sobre destiné aux rites vulcanoïdes. Les disciples de Surak y méditent sur la logique, la maîtrise de soi et la place de chacun dans la société.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/RitualSpot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <statBases>
+      <WorkToBuild>0</WorkToBuild>
+    </statBases>
+    <rotatable>false</rotatable>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <useHitPoints>false</useHitPoints>
+    <uiOrder>2100</uiOrder>
+    <passability>Standable</passability>
+    <building>
+      <sowTag>SupportPlantsOnly</sowTag>
+      <canPlaceOverImpassablePlant>false</canPlaceOverImpassablePlant>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wakeDormantPawnsOnConstruction>false</wakeDormantPawnsOnConstruction>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+      <buildingTags>
+        <li>RitualFocus</li>
+      </buildingTags>
+    </building>
+  </ThingDef>
+</Defs>

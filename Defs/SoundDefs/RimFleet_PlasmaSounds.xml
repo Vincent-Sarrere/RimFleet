@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - SONS PLASMA                                   -->
+  <!-- ========================================================= -->
+
+  <SoundDef>
+    <defName>RimFleet_PlasmaRifleShot</defName>
+
+    <context>MapOnly</context>
+
+    <maxSimultaneous>4</maxSimultaneous>
+
+    <subSounds>
+      <li>
+
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Weapons/Plasma/PlasmaRifleShot</clipPath>
+          </li>
+        </grains>
+
+        <!-- Volume du tir du Fusil à plasma Mk I -->
+        <volumeRange>
+          <min>30</min>
+          <max>30</max>
+        </volumeRange>
+
+      </li>
+    </subSounds>
+
+  </SoundDef>
+
+</Defs>

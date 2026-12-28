@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================= -->
+  <!-- RIMFLEET - PLASMA RIFLE MK I                             -->
+  <!-- ========================================================= -->
+
+
+  <!-- ========================================================= -->
+  <!-- PROJECTILE                                                -->
+  <!-- ========================================================= -->
+
+  <!--
+    Architecture validée en jeu :
+
+    - projectile basé sur Beam vanilla Odyssey
+    - thingClass = Beam
+    - DamageDef = RimFleet_Plasma
+    - aucun ThingClass Plasma personnalisé
+
+    L'incendie spécifique est géré séparément
+    par le patch Harmony RimFleet.
+  -->
+
+  <ThingDef ParentName="BaseBullet">
+
+    <defName>RimFleet_Projectile_Plasma</defName>
+
+    <label>plasma bolt</label>
+
+    <thingClass>Beam</thingClass>
+
+
+    <!-- ===================================================== -->
+    <!-- GRAPHISME DU PROJECTILE                              -->
+    <!-- ===================================================== -->
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+    </graphicData>
+
+
+    <!-- ===================================================== -->
+    <!-- COMPORTEMENT DU PROJECTILE                           -->
+    <!-- ===================================================== -->
+
+    <projectile>
+
+      <damageDef>RimFleet_Plasma</damageDef>
+
+
+      <!--
+        Dégâts validés en jeu.
+
+        Le Plasma Mk I est conçu comme une arme lourde
+        efficace contre les organiques et les mécanoïdes.
+      -->
+
+      <damageAmountBase>100</damageAmountBase>
+
+
+      <!--
+        Pénétration validée : 50 %.
+
+        Le DamageDef RimFleet_Plasma utilise
+        armorCategory = Sharp.
+      -->
+
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+
+
+      <!--
+        Effet visuel Beam Repeater Odyssey.
+      -->
+
+      <beamMoteDef>Mote_BeamRepeaterLaser</beamMoteDef>
+
+      <beamStartOffset>0.5</beamStartOffset>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- ========================================================= -->
+  <!-- ARME : FUSIL À PLASMA MK I                               -->
+  <!-- ========================================================= -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+
+    <defName>RimFleet_PlasmaRifle</defName>
+
+    <label>fusil à plasma Mk I</label>
+
+    <!--
+      Description volontairement conservée sur une seule ligne
+      afin d'éviter les erreurs leading/trailing whitespace.
+    -->
+
+    <description>Fusil énergétique RimFleet projetant du plasma à haute énergie. Ses tirs extrêmement puissants peuvent traverser les boucliers conventionnels et enflammer les cibles inflammables.</description>
+
+
+    <!-- ===================================================== -->
+    <!-- GRAPHISME DE L'ARME                                  -->
+    <!-- ===================================================== -->
+
+    <!--
+      Texture et dimensions validées en jeu.
+
+      Fichier :
+      Textures/Things/Item/Equipment/WeaponRanged/PlasmaRifle.png
+    -->
+
+    <graphicData>
+
+      <texPath>Things/Item/Equipment/WeaponRanged/PlasmaRifle</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>(1.0,0.5)</drawSize>
+
+    </graphicData>
+
+
+    <!-- ===================================================== -->
+    <!-- COÛT DE FABRICATION                                  -->
+    <!-- ===================================================== -->
+
+    <!--
+      Coût validé :
+
+      - 100 acier
+      - 100 plastacier
+      - 20 uranium
+      - 50 chemfuel
+      - 1 composant avancé
+    -->
+
+    <costList>
+
+      <Steel>100</Steel>
+
+      <Plasteel>100</Plasteel>
+
+      <Uranium>20</Uranium>
+
+      <Chemfuel>50</Chemfuel>
+
+      <ComponentSpacer>1</ComponentSpacer>
+
+    </costList>
+
+
+    <!-- ===================================================== -->
+    <!-- INTERACTION                                          -->
+    <!-- ===================================================== -->
+
+    <soundInteract>Interact_Rifle</soundInteract>
+
+
+    <!-- ===================================================== -->
+    <!-- TECHNOLOGIE                                          -->
+    <!-- ===================================================== -->
+
+    <techLevel>Spacer</techLevel>
+
+
+    <!-- ===================================================== -->
+    <!-- CLASSE                                               -->
+    <!-- ===================================================== -->
+
+    <weaponClasses>
+
+      <li>Ranged</li>
+
+    </weaponClasses>
+
+
+    <!-- ===================================================== -->
+    <!-- STATISTIQUES                                         -->
+    <!-- ===================================================== -->
+
+    <statBases>
+
+      <!-- Travail de fabrication validé -->
+      <WorkToMake>6000</WorkToMake>
+
+      <Mass>4</Mass>
+
+      <AccuracyTouch>0.70</AccuracyTouch>
+
+      <AccuracyShort>0.80</AccuracyShort>
+
+      <AccuracyMedium>0.75</AccuracyMedium>
+
+      <AccuracyLong>0.65</AccuracyLong>
+
+      <!-- Récupération validée : 2,2 secondes -->
+      <RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
+
+    </statBases>
+
+
+    <!-- ===================================================== -->
+    <!-- RECETTE                                              -->
+    <!-- ===================================================== -->
+
+    <!--
+      Fabrication validée :
+
+      - Atelier de fabrication
+      - Crafting 8 minimum
+      - Recherche BeamWeapons
+    -->
+
+    <!-- Fabrication définie par la RecipeDef explicite RimFleet. -->
+    <recipeMaker Inherit="False" IsNull="True" />
+
+
+    <!-- ===================================================== -->
+    <!-- TAGS                                                 -->
+    <!-- ===================================================== -->
+
+    <weaponTags>
+
+      <li>GunAdvanced</li>
+
+    </weaponTags>
+
+
+    <!-- ===================================================== -->
+    <!-- TIR                                                  -->
+    <!-- ===================================================== -->
+
+    <verbs>
+
+      <li>
+
+        <verbClass>Verb_Shoot</verbClass>
+
+        <label>tir plasma</label>
+
+        <hasStandardCommand>true</hasStandardCommand>
+
+        <defaultProjectile>RimFleet_Projectile_Plasma</defaultProjectile>
+
+
+        <!-- Coup par coup -->
+        <burstShotCount>1</burstShotCount>
+
+
+        <!-- Temps de visée validé : 1,5 seconde -->
+        <warmupTime>1.5</warmupTime>
+
+
+        <!-- Portée validée -->
+        <range>24</range>
+
+
+        <!-- Son RimFleet validé en jeu -->
+        <soundCast>RimFleet_PlasmaRifleShot</soundCast>
+
+        <soundCastTail>GunTail_Medium</soundCastTail>
+
+        <muzzleFlashScale>4</muzzleFlashScale>
+
+      </li>
+
+    </verbs>
+
+
+    <!-- ===================================================== -->
+    <!-- CORPS À CORPS                                        -->
+    <!-- ===================================================== -->
+
+    <tools>
+
+      <li>
+
+        <label>crosse</label>
+
+        <capacities>
+
+          <li>Blunt</li>
+
+        </capacities>
+
+        <power>9</power>
+
+        <cooldownTime>2.4</cooldownTime>
+
+      </li>
+
+    </tools>
+
+  </ThingDef>
+
+</Defs>

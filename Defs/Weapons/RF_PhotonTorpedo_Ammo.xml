@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RF_PhotonTorpedoAmmo_MkI</defName>
+    <label>Mk I photon torpedo (ammunition)</label>
+    <description>Physical ammunition for the Mk I photon torpedo launcher. Delivered by colonists before internal loading.</description>
+    <graphicData>
+      <texPath>Things/Projectile/RimFleet_PhaserBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>250</MarketValue>
+      <Mass>2</Mass>
+    </statBases>
+    <stackLimit>25</stackLimit>
+  </ThingDef>
+</Defs>

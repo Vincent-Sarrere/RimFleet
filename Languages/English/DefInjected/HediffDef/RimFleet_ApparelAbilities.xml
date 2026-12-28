@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RimFleet_Hediff_EmotionalDiscipline.label>emotional discipline</RimFleet_Hediff_EmotionalDiscipline.label>
+  <RimFleet_Hediff_EmotionalDiscipline.description>This Vulcanoid's emotional control reduces their mental break threshold by 5 percentage points for one day.</RimFleet_Hediff_EmotionalDiscipline.description>
+  <RimFleet_Hediff_LogicalConcentration.label>logical concentration</RimFleet_Hediff_LogicalConcentration.label>
+  <RimFleet_Hediff_LogicalConcentration.description>For one day, this Vulcanoid's research speed increases by 20 percentage points and global learning factor by 10 percentage points.</RimFleet_Hediff_LogicalConcentration.description>
+  <RimFleet_Hediff_MasterPresence.label>Surak's serenity</RimFleet_Hediff_MasterPresence.label>
+  <RimFleet_Hediff_MasterPresence.description>Surak's teachings reduce this colonist's mental break threshold by 10 percentage points for one day.</RimFleet_Hediff_MasterPresence.description>
+  <RimFleet_Hediff_DiplomaticPresence.label>diplomatic presence</RimFleet_Hediff_DiplomaticPresence.label>
+  <RimFleet_Hediff_DiplomaticPresence.description>Diplomatic influence increases this colonist's social impact and negotiation ability by 10 percentage points for one day.</RimFleet_Hediff_DiplomaticPresence.description>
+  <RimFleet_Hediff_CasteBonus_Student.label>student discipline</RimFleet_Hediff_CasteBonus_Student.label>
+  <RimFleet_Hediff_CasteBonus_Student.description>Vulcanoid studies increase global learning factor by 5 percentage points.</RimFleet_Hediff_CasteBonus_Student.description>
+  <RimFleet_Hediff_CasteBonus_Logician.label>logician discipline</RimFleet_Hediff_CasteBonus_Logician.label>
+  <RimFleet_Hediff_CasteBonus_Logician.description>Mastery of logic increases research speed by 10 percentage points.</RimFleet_Hediff_CasteBonus_Logician.description>
+  <RimFleet_Hediff_CasteBonus_Master.label>Vulcanoid mastery</RimFleet_Hediff_CasteBonus_Master.label>
+  <RimFleet_Hediff_CasteBonus_Master.description>Superior mental discipline increases psychic sensitivity by 10 percentage points.</RimFleet_Hediff_CasteBonus_Master.description>
+  <RimFleet_Hediff_CasteBonus_Diplomat.label>diplomatic discipline</RimFleet_Hediff_CasteBonus_Diplomat.label>
+  <RimFleet_Hediff_CasteBonus_Diplomat.description>Diplomatic training increases negotiation ability by 10 percentage points.</RimFleet_Hediff_CasteBonus_Diplomat.description>
+  <RimFleet_Hediff_CasteBonus_Ambassador.label>ambassador authority</RimFleet_Hediff_CasteBonus_Ambassador.label>
+  <RimFleet_Hediff_CasteBonus_Ambassador.description>Diplomatic experience increases social impact by 10 percentage points.</RimFleet_Hediff_CasteBonus_Ambassador.description>
+  <RimFleet_Hediff_LogicalConcentration.stages.0.label>focused</RimFleet_Hediff_LogicalConcentration.stages.0.label>
+  <RimFleet_Hediff_MasterPresence.stages.0.label>guided by Surak</RimFleet_Hediff_MasterPresence.stages.0.label>
+  <RimFleet_Hediff_DiplomaticPresence.stages.0.label>diplomatic influence</RimFleet_Hediff_DiplomaticPresence.stages.0.label>
+</LanguageData>
