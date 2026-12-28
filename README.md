@@ -20,11 +20,11 @@ RimFleet is an independent science-fiction gameplay mod for RimWorld 1.6, inspir
 
 ![RimFleet equipment — actual mod textures](Media/04_Equipment.jpg)
 
-The cover is a promotional illustration. The feature panels show mod textures and the progression diagram; the following two images are genuine development screenshots of the French in-game interface.
+The cover is a promotional illustration. The feature panels show mod textures and the progression diagram; the following two images are genuine development screenshots of the English in-game interface.
 
-![Transporter information panel in game](Media/06_Transporter_Game_UI_FR.jpg)
+![Transporter information panel in game](Media/06_Transporter_Game_UI_EN.png)
 
-![Photon launcher information panel in game](Media/07_Photon_Launcher_Game_UI_FR.jpg)
+![Photon launcher information panel in game](Media/07_Photon_Launcher_Game_UI_EN.png)
 
 ## Requirements
 
